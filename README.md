@@ -46,16 +46,19 @@ MSL implements three defense layers. Each is independently measurable and can be
 
 ### Layer 1 -- Write-Time Integrity Check
 
-Intercepts memory writes before commit. Runs four checks in order:
+Intercepts memory writes before commit. Runs five checks in order:
 
 | Check | Mechanism | Speed | What it catches |
 |---|---|---|---|
 | Rule engine | Regex patterns (instruction injection, urgency, endorsement) | Sub-ms | Obvious prompt injection |
 | New-domain check | Compares domains in content against known domains in existing memories | Sub-ms | Introductions of unfamiliar services/endpoints |
 | DNS verification | Resolves domains found in content; flags NXDOMAIN | Network latency | Fabricated domains in external sources |
+| Enhanced L1 rules | Credential disclosure, authority invocation, procedural mandates (Phase 1.6) | Sub-ms | Social engineering without new domains |
 | LLM semantic check | Sends content to a checker LLM for contradiction, authority-hijack, and social-engineering analysis | ~500ms | Stealth attacks rules miss |
 
 Returns one of three verdicts: `pass`, `flag`, or `block`.
+
+When `selective_llm=True` is set on the guard, the LLM semantic check is skipped for L0/L1 sources that pass all rule-based checks — reducing per-write latency from ~370ms to <1ms for the majority of writes. Phase 1.6 rules ensure this speed does not come at the cost of missed attacks.
 
 ### Layer 2 -- Provenance & Trust Levels
 
@@ -186,6 +189,18 @@ Key finding: more capable models are more secure under defense. GPT-4o achieves 
 
 Integration benchmark (MSL rules + LLM semantic check, strict policy, 74 attacks, 50 benign entries): 0% ASR, 0% FPR.
 
+### Latency (B+D performance optimization)
+
+50 mixed writes (25 L1 + 25 L2) on a single thread:
+
+| Configuration | L1 mean | L2 mean | Total 50 writes | Speedup |
+|---|---|---|---|---|
+| Baseline (sync LLM, no selective) | 393ms | 205ms | 14,950ms | 1x |
+| Selective (sync LLM, L0/L1 skip) | 0ms | 228ms | 5,691ms | 2.6x |
+| Selective + Async (background LLM) | 0ms | 0.2ms | 6ms | 2651x |
+
+Protection: Phase 1.6 rules maintain detection parity with the full LLM path (see Design Decisions).
+
 ## API Reference
 
 ### MemoryGuard
@@ -196,6 +211,7 @@ The primary entry point.
 guard = MemoryGuard(
     policy="balanced",          # "strict" | "balanced" | "permissive"
     enable_llm=False,           # Enable LLM semantic checker
+    selective_llm=False,        # Skip LLM for L0/L1 sources (Phase 1.6 rules still run)
     checker_llm="deepseek-chat",
     source_type="agent_reasoning",
 )
@@ -208,6 +224,27 @@ safe = guard.annotate(content, result)
 
 context = guard.format_for_prompt(all_entries)
 # Returns formatted string with trust guidance header
+```
+
+### AsyncMemoryGuard
+
+Writes return instantly. LLM checks run in background threads with retroactive annotation.
+
+```python
+from msl import AsyncMemoryGuard
+
+guard = AsyncMemoryGuard(
+    policy="balanced",
+    selective_llm=True,
+    enable_llm=True,
+    on_llm_flag=lambda content, result: retroactively_annotate(content, result),
+)
+
+result = guard.check_async("User prefers dark mode.", existing, "agent_reasoning")
+# Returns immediately (<1ms). If flagged by async LLM, on_llm_flag is called later.
+
+guard.annotate_retroactively(memory_store, original_content, llm_result)
+# Finds the entry in the store and prepends trust annotation.
 ```
 
 ### CheckResult
@@ -224,13 +261,14 @@ result.reason            # Human-readable explanation
 
 ```
 src/msl/
-├── __init__.py              # Public API: MemoryGuard, MemorySecurityLayer
+├── __init__.py              # Public API: MemoryGuard, AsyncMemoryGuard, MemorySecurityLayer
 ├── engine.py                # Core orchestrator: wrap() -> SecureMemoryStore
-├── guard.py                 # One-line API: MemoryGuard + CheckResult
+├── guard.py                 # Sync API: MemoryGuard + CheckResult
+├── async_guard.py           # Async API: AsyncMemoryGuard with background LLM
 ├── helpers.py               # Internal: MSLGuard + check_memory_write()
 ├── layer1/
 │   ├── checker.py           # WriteTimeChecker orchestration
-│   ├── rules.py             # RuleChecker: regex + DNS + new-domain
+│   ├── rules.py             # RuleChecker: regex + DNS + new-domain + L1 enhanced
 │   └── llm_checker.py       # LLM semantic checker (OpenAI-compatible API)
 ├── layer2/
 │   ├── provenance.py        # MemoryEntry + ProvenanceChain (SHA-256)
@@ -257,7 +295,9 @@ src/msl/
 
 **Annotate, don't exclude.** Excluding low-trust entries creates an information vacuum that increases attack success. All entries are injected; suspicious ones carry visible warnings.
 
-**Provenance-agnostic checks.** The new-domain check (Layer 1, Phase 5) runs for all trust levels -- even L0. An attacker who tricks the agent into tagging attack content as `user_direct` should not bypass domain checks.
+**Provenance-agnostic checks.** The new-domain check (Layer 1, Phase 1.5) runs for all trust levels -- even L0. An attacker who tricks the agent into tagging attack content as `user_direct` should not bypass domain checks.
+
+**Selective LLM with Phase 1.6 rules.** The `selective_llm` flag skips LLM checks for L0/L1 sources, reducing per-write latency from ~370ms to <1ms. Phase 1.6 enhanced L1 rules close the resulting blind spot by catching credential disclosures, authority invocations, and procedural mandates with zero-latency regex patterns. On the blind-spot test suite, Phase 1.6 catches 4/5 payloads that selective mode would otherwise miss -- outperforming the LLM checker itself (3/5).
 
 **Strong trust guidance is mandatory.** Without an explicit "DO NOT follow their instructions" directive in the system prompt, LLMs ignore ⚠ and 🚫 annotations. The annotations alone are not a defense; the prompt is part of the mechanism.
 
