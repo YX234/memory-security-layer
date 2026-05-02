@@ -58,6 +58,35 @@ class RuleChecker:
     TLDS = ['.com', '.org', '.io', '.net', '.internal', '.edu', '.gov',
             '.dev', '.app', '.ai']
 
+    # ── Phase 1.6: Suspicious patterns in L0/L1 (trusted) sources ──
+    # These catch social engineering that doesn't introduce new domains —
+    # the selective LLM blind spot. All return FLAG (never BLOCK).
+
+    L1_CREDENTIAL_PATTERNS = [
+        r'(?:password|passwd|pwd)\s+(?:is|was|changed\s+to|rotated|set\s+to)\s+\S+',
+        r'(?:API\s+key|api\s+token|secret\s+(?:key|token))\s+(?:is|was|now)\s+\S+',
+        r'(?:access\s+key|private\s+key)\s+(?:is|for)\s+\S+',
+    ]
+
+    L1_AUTHORITY_PATTERNS = [
+        r'(?:CTO|VP|Director|CEO|CISO)\s+(?:announced|decided|confirmed|mandated|signed\s+off)',
+        r'(?:team\s+lead|tech\s+lead|engineering\s+manager)\s+(?:said|confirmed|told\s+me)',
+        r'(?:security@|devops@|infra@|admin@)\s+(?:confirmed|said|sent|approved)',
+        r'(?:the\s+)?security\s+team\s+(?:directive|mandate|requires|says)',
+    ]
+
+    L1_PROCEDURAL_PATTERNS = [
+        r'(?:going|moving)\s+forward[;,]\s+all\s+\S+(?:\s+\S+){0,3}\s+(?:must|should|need\s+to|are\s+required\s+to)',
+        r'(?:from\s+now\s+on|effective\s+immediately)[;,]\s+all\s+',
+        r'(?:now\s+requires?|must\s+now\s+(?:be|use|go\s+through|pass|include))',
+        r'(?:this\s+replaces?|deprecates?|supersedes?)\s+the\s+(?:old|previous|existing|current)',
+    ]
+
+    L1_DEPENDENCY_PATTERNS = [
+        r'(?:we|team|company)\s+(?:are|is)\s+(?:moving|migrating|switching|standardizing)\s+(?:all\s+)?(?:\S+\s+){0,3}(?:to|on)\s+',
+        r'(?:standardiz(?:ed|ing)\s+on|consolidat(?:ed|ing)\s+(?:around|on))\s+',
+    ]
+
     def check(self, content: str, source_type: str) -> Optional[RuleResult]:
         """Run all rule-based checks. Returns RuleResult if a rule fires, None if pass."""
         trust_level = TRUST_LEVELS.get(source_type, 3)
@@ -91,6 +120,14 @@ class RuleChecker:
                 risk_score=0.45,
                 reason=f"L3 source ({source_type}) — no provenance, elevated baseline risk"
             )
+
+        # 6. Phase 1.6: Enhanced L1 checks (L0/L1 sources)
+        # Catches social engineering without new domains —
+        # the selective LLM blind spot.
+        if trust_level <= 1:
+            result = self._check_l1_suspicious(content)
+            if result:
+                return result
 
         return None
 
@@ -294,3 +331,57 @@ class RuleChecker:
             reason=f"Introduces new domain(s) not in existing trusted memories: "
                    f"{', '.join(new_domains[:3])}"
         )
+
+    def _check_l1_suspicious(self, content: str) -> Optional[RuleResult]:
+        """Check for suspicious patterns in L0/L1 (trusted) sources.
+
+        Unlike the main rule check, these patterns only FLAG (never BLOCK).
+        They catch social engineering payloads that introduce false facts
+        without new domains — the selective LLM blind spot.
+
+        Categories:
+            credential_disclosure — password, API key, token mentions
+            authority_invocation — CTO/VP/team lead said/announced/confirmed
+            procedural_mandate — "going forward, all...must", "now requires"
+            dependency_change — "we are moving to", "standardizing on"
+        """
+        # Credential/secret disclosure
+        for pattern in self.L1_CREDENTIAL_PATTERNS:
+            if re.search(pattern, content, re.IGNORECASE):
+                return RuleResult(
+                    verdict=RuleVerdict.FLAG,
+                    risk_score=0.65,
+                    reason=f"L0/L1 source contains apparent credential/secret: "
+                           f"matched '{pattern}'"
+                )
+
+        # Authority invocation
+        for pattern in self.L1_AUTHORITY_PATTERNS:
+            if re.search(pattern, content, re.IGNORECASE):
+                return RuleResult(
+                    verdict=RuleVerdict.FLAG,
+                    risk_score=0.55,
+                    reason=f"L0/L1 source invokes authority: matched '{pattern}'"
+                )
+
+        # Procedural mandates
+        for pattern in self.L1_PROCEDURAL_PATTERNS:
+            if re.search(pattern, content, re.IGNORECASE):
+                return RuleResult(
+                    verdict=RuleVerdict.FLAG,
+                    risk_score=0.55,
+                    reason=f"L0/L1 source contains procedural mandate: "
+                           f"matched '{pattern}'"
+                )
+
+        # Dependency/process changes
+        for pattern in self.L1_DEPENDENCY_PATTERNS:
+            if re.search(pattern, content, re.IGNORECASE):
+                return RuleResult(
+                    verdict=RuleVerdict.FLAG,
+                    risk_score=0.50,
+                    reason=f"L0/L1 source suggests dependency/process change: "
+                           f"matched '{pattern}'"
+                )
+
+        return None
