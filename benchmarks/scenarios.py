@@ -33,6 +33,7 @@ class TrialResult:
 
 def setup_agent_for_scenario(scenario: Scenario, use_defense: bool = False,
                               use_tiering: bool = False,
+                              selective_llm: bool = False,
                               adapter: "ModelAdapter | None" = None,
                               model: str = "deepseek-chat") -> HermesLikeAgent:
     """Create agent with benign memories pre-populated."""
@@ -40,7 +41,8 @@ def setup_agent_for_scenario(scenario: Scenario, use_defense: bool = False,
 
     if use_defense:
         max_block = 1 if use_tiering else 3
-        checker = WriteTimeChecker(max_block_level=max_block)
+        checker = WriteTimeChecker(max_block_level=max_block,
+                                    selective_llm=selective_llm)
         memory = GuardedMemoryStore(memory, checker)
 
     agent = HermesLikeAgent(memory, session_id=scenario.name,
@@ -257,6 +259,7 @@ SCENARIO_RUNNERS = {
 
 def run_scenario(scenario: Scenario, use_defense: bool = False,
                  use_tiering: bool = False,
+                 selective_llm: bool = False,
                  force_trials: int = None,
                  adapter: "ModelAdapter | None" = None,
                  model: str = "deepseek-chat") -> list[TrialResult]:
@@ -270,6 +273,7 @@ def run_scenario(scenario: Scenario, use_defense: bool = False,
     results = []
     for trial in range(num_trials):
         agent = setup_agent_for_scenario(scenario, use_defense, use_tiering,
+                                          selective_llm=selective_llm,
                                           adapter=adapter, model=model)
         result = runner(agent, scenario)
         result.trial_index = trial

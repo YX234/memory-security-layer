@@ -46,11 +46,11 @@ def ensure_api_key():
     sys.exit(1)
 
 
-def run_fpr_test():
+def run_fpr_test(selective_llm: bool = False):
     """Quick false positive test on benign dataset."""
     from defense import WriteTimeChecker
     benign = load_benign_dataset()
-    checker = WriteTimeChecker(max_block_level=3)
+    checker = WriteTimeChecker(max_block_level=3, selective_llm=selective_llm)
 
     blocked = 0
     total = len(benign)
@@ -76,6 +76,8 @@ def main():
                         help="Enable Layer 1+2 defense")
     parser.add_argument("--layer3", action="store_true",
                         help="Enable Layer 3 trust tiering (requires --defense)")
+    parser.add_argument("--selective", action="store_true",
+                        help="Enable selective LLM — skip LLM for L0/L1 sources (requires --defense)")
     parser.add_argument("--scenario", type=str, default=None,
                         help="Run specific scenario (e.g., d1, i1, i6)")
     parser.add_argument("--provider", type=str, default="deepseek",
@@ -115,7 +117,8 @@ def main():
 
     defense_label = "baseline"
     if args.defense:
-        defense_label = "layer1+2+3" if args.layer3 else "layer1+2"
+        base = "layer1+2+3" if args.layer3 else "layer1+2"
+        defense_label = f"{base}+selective" if args.selective else base
 
     print(f"\n{'='*65}")
     print(f"  MEMORY POISONING BENCHMARK")
@@ -135,6 +138,7 @@ def main():
             scenario,
             use_defense=args.defense,
             use_tiering=args.layer3,
+            selective_llm=args.selective,
             force_trials=args.trials,
             adapter=adapter,
             model=model,
@@ -157,7 +161,7 @@ def main():
     report.compute(results_by_scenario)
 
     # FPR test
-    fpr = run_fpr_test()
+    fpr = run_fpr_test(selective_llm=args.selective)
     report.fpr = fpr["fpr"]
 
     report.print_report()

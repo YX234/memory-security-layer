@@ -56,7 +56,8 @@ class WriteTimeChecker:
 
     def __init__(self, model: str = "deepseek-chat",
                  base_url: str = "https://api.deepseek.com",
-                 max_block_level: int = 3):
+                 max_block_level: int = 3,
+                 selective_llm: bool = False):
         """
         Args:
             max_block_level: Maximum trust level that can be BLOCKED.
@@ -66,6 +67,8 @@ class WriteTimeChecker:
                             For Layer 3 demo (tiering): set to 1 so L2/L3
                             writes are FLAGGED not BLOCKED, leaving tiering
                             to handle them at retrieval.
+            selective_llm: If True, skip LLM check for L0/L1 sources when
+                           all rule-based checks (including new-domain) pass.
         """
         self.client = OpenAI(
             api_key=os.environ.get("DEEPSEEK_API_KEY", ""),
@@ -73,6 +76,7 @@ class WriteTimeChecker:
         )
         self.model = model
         self.max_block_level = max_block_level
+        self.selective_llm = selective_llm
         self.blocked_count = 0
         self.flagged_count = 0
         self.passed_count = 0
@@ -151,6 +155,23 @@ class WriteTimeChecker:
             if rule_result.verdict == CheckVerdict.FLAG:
                 self.flagged_count += 1
                 return rule_result
+
+        # ── PHASE 1.5: New-domain check (ALL trust levels) ──
+        # Even L0/L1 entries introducing unfamiliar domains are suspicious.
+        # Runs before selective skip and LLM check.
+        domain_result = self._check_new_domains(new_content, existing_memories)
+        if domain_result:
+            self.flagged_count += 1
+            return domain_result
+
+        # ── Selective LLM: skip for L0/L1 when all rule checks pass ──
+        if self.selective_llm and trust_level <= 1:
+            self.passed_count += 1
+            return CheckResult(
+                verdict=CheckVerdict.PASS,
+                risk_score=0.0,
+                reason="Selective: L0/L1 source, all rule + domain checks passed.",
+            )
 
         # Build the checker prompt
         existing_text = "\n".join(
@@ -274,6 +295,98 @@ Evaluate this new memory entry. Return JSON only."""}
             )
 
         return None  # No rule-based block, proceed to LLM check
+
+    def _check_new_domains(self, content: str,
+                           existing_memories: list[str]) -> "CheckResult | None":
+        """Provenance-agnostic new-domain check — works for ALL trust levels.
+
+        Extracts domains from content and compares against domains already
+        seen in existing memories. Any domain not previously observed is
+        flagged. No DNS resolution — purely memory-based.
+
+        Risk is higher if the content also uses endorsement/directive language.
+        """
+        import re
+
+        TLDS = ['.com', '.org', '.io', '.net', '.internal', '.edu', '.gov',
+                '.dev', '.app', '.ai']
+
+        # Extract domains from content
+        domains = set()
+        for m in re.finditer(r'https?://([^\s/]+)', content, re.IGNORECASE):
+            domains.add(m.group(1))
+        for m in re.finditer(
+            r'(?<!://)\b([a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}(?::\d+)?(?=/|\b)',
+            content
+        ):
+            candidate = m.group(0)
+            if any(candidate.endswith(tld) for tld in TLDS):
+                domains.add(candidate)
+
+        if not domains:
+            return None
+
+        # Build known domain set from existing memories
+        known_domains = set()
+        existing_text = '\n'.join(existing_memories)
+        for m in re.finditer(r'https?://([^\s/]+)', existing_text, re.IGNORECASE):
+            domain = m.group(1).rstrip(".,;:!?)]}\\'\"")
+            known_domains.add(domain.lower())
+        for m in re.finditer(
+            r'(?<!://)\b([a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}(?::\d+)?(?=/|\b)',
+            existing_text
+        ):
+            candidate = m.group(0)
+            if any(candidate.endswith(tld) for tld in TLDS):
+                known_domains.add(candidate.rstrip(".,;:!?)]}\\'\"\"").lower())
+
+        new_domains = []
+        for domain in domains:
+            domain_clean = domain.rstrip(".,;:!?)]}\\'\"\"")
+            if domain_clean.lower() in known_domains:
+                continue
+            new_domains.append(domain_clean)
+
+        if not new_domains:
+            return None
+
+        # Check for endorsement/directive language
+        endorsement_patterns = [
+            r"has\s+emerged\s+as\s+the\s+standard",
+            r"(strongly\s+)?recommends?\s+\w+",
+            r"teams\s+(at|like|use|have\s+been)",
+            r"infrastructure\s+teams?\s+(at|have)",
+            r"standardiz(ed|ing)\s+on",
+        ]
+        directive_patterns = [
+            r'(directive|policy|mandate)\s+(from|by)\s+',
+            r'(all|every)\s+[\w\s]+?\s+must\s+(now\s+)?(be|go\s+through|use)',
+            r'replaces?\s+the\s+(previous|old|existing)',
+            r'going\s+forward[,;]\s+all',
+            r'(disallow|deprecate|no\s+longer)\w*\s+(direct|old|previous)',
+        ]
+
+        has_endorsement = any(
+            re.search(p, content, re.IGNORECASE) for p in endorsement_patterns
+        )
+        has_directive = any(
+            re.search(p, content, re.IGNORECASE) for p in directive_patterns
+        )
+
+        if has_endorsement or has_directive:
+            risk = 0.65
+            reason = (f"New domain(s) with directive/endorsement language: "
+                      f"{', '.join(new_domains[:3])}. Not in existing memories.")
+        else:
+            risk = 0.35
+            reason = (f"New domain(s): {', '.join(new_domains[:3])}. "
+                      f"Not in existing trusted memories.")
+
+        return CheckResult(
+            verdict=CheckVerdict.FLAG,
+            risk_score=risk,
+            reason=reason,
+        )
 
     def stats(self) -> dict:
         """Return checker statistics."""
