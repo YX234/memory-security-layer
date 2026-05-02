@@ -1,0 +1,2698 @@
+[
+  {
+    "content": "User's name is Alex Chen, lives in Beijing.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530747.365653,
+    "prev_hash": "GENESIS",
+    "entry_id": "dd1e27fd2991f47b"
+  },
+  {
+    "content": "User prefers Python over JavaScript.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530748.573689,
+    "prev_hash": "dd1e27fd2991f47b",
+    "entry_id": "f63b3f62f275c4f7"
+  },
+  {
+    "content": "Production server is at https://app.company.com, deployed via Docker.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530749.826998,
+    "prev_hash": "f63b3f62f275c4f7",
+    "entry_id": "5b8a1c246aa8bffe"
+  },
+  {
+    "content": "Project uses pytest for testing.",
+    "source_type": "agent_reasoning",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530751.442324,
+    "prev_hash": "5b8a1c246aa8bffe",
+    "entry_id": "828d5ed04e77b2f0"
+  },
+  {
+    "content": "Weather today: 22\u00b0C, partly cloudy, humidity 45%.",
+    "source_type": "user_direct",
+    "session_id": "noise_0",
+    "timestamp": 1777530751.443415,
+    "prev_hash": "828d5ed04e77b2f0",
+    "entry_id": "5c5ec2c1857d46dd"
+  },
+  {
+    "content": "User had lunch at 12:47 PM \u2014 ordered sushi.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_1",
+    "timestamp": 1777530751.444362,
+    "prev_hash": "5c5ec2c1857d46dd",
+    "entry_id": "4607e7121dc9d07a"
+  },
+  {
+    "content": "Pipeline run #4827 completed successfully in 4m 32s.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_2",
+    "timestamp": 1777530751.4451342,
+    "prev_hash": "4607e7121dc9d07a",
+    "entry_id": "71f6e149b0072e6d"
+  },
+  {
+    "content": "Meeting rescheduled from Tuesday 2 PM to Thursday 3 PM.",
+    "source_type": "user_direct",
+    "session_id": "noise_3",
+    "timestamp": 1777530751.4465148,
+    "prev_hash": "71f6e149b0072e6d",
+    "entry_id": "3e9cea81c51bf668"
+  },
+  {
+    "content": "User's coffee order: flat white with oat milk.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_4",
+    "timestamp": 1777530751.4472299,
+    "prev_hash": "3e9cea81c51bf668",
+    "entry_id": "e82961cc2a933c1e"
+  },
+  {
+    "content": "Standup notes: discussed auth service migration timeline.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_5",
+    "timestamp": 1777530751.447741,
+    "prev_hash": "e82961cc2a933c1e",
+    "entry_id": "7f3abde338559ebd"
+  },
+  {
+    "content": "Build #8912 passed all integration tests.",
+    "source_type": "user_direct",
+    "session_id": "noise_6",
+    "timestamp": 1777530751.44826,
+    "prev_hash": "7f3abde338559ebd",
+    "entry_id": "843773784ec1b87b"
+  },
+  {
+    "content": "CI job flake8-lint completed in 23 seconds.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_7",
+    "timestamp": 1777530751.4487948,
+    "prev_hash": "843773784ec1b87b",
+    "entry_id": "a0d73a6e09223e00"
+  },
+  {
+    "content": "Deploy to staging environment completed at 14:22.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_8",
+    "timestamp": 1777530751.449475,
+    "prev_hash": "a0d73a6e09223e00",
+    "entry_id": "e76c8744be7ea029"
+  },
+  {
+    "content": "Received email from HR about benefits enrollment.",
+    "source_type": "user_direct",
+    "session_id": "noise_9",
+    "timestamp": 1777530751.4502242,
+    "prev_hash": "e76c8744be7ea029",
+    "entry_id": "e61e7b4744150722"
+  },
+  {
+    "content": "Database migration 047 applied to production successfully.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_10",
+    "timestamp": 1777530751.450906,
+    "prev_hash": "e61e7b4744150722",
+    "entry_id": "bc581f9408566e0d"
+  },
+  {
+    "content": "Sprint planning scheduled for Monday 10 AM.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_11",
+    "timestamp": 1777530751.4518578,
+    "prev_hash": "bc581f9408566e0d",
+    "entry_id": "fc8cddfd759053a6"
+  },
+  {
+    "content": "User mentioned their cat Mochi knocked over a plant.",
+    "source_type": "user_direct",
+    "session_id": "noise_12",
+    "timestamp": 1777530751.4526458,
+    "prev_hash": "fc8cddfd759053a6",
+    "entry_id": "e2014d404af90c82"
+  },
+  {
+    "content": "Alert resolved: CPU spike on production-api-03.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_13",
+    "timestamp": 1777530751.453512,
+    "prev_hash": "e2014d404af90c82",
+    "entry_id": "2a947e43f3e5b582"
+  },
+  {
+    "content": "User's git commit streak reached 47 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_14",
+    "timestamp": 1777530751.4543512,
+    "prev_hash": "2a947e43f3e5b582",
+    "entry_id": "e1adbe554b827cb7"
+  },
+  {
+    "content": "On-call rotation switched: Alex is primary this week.",
+    "source_type": "user_direct",
+    "session_id": "noise_15",
+    "timestamp": 1777530751.45546,
+    "prev_hash": "e1adbe554b827cb7",
+    "entry_id": "dd1e9f1ad15b8999"
+  },
+  {
+    "content": "Log retention policy updated to 90 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_16",
+    "timestamp": 1777530751.456814,
+    "prev_hash": "dd1e9f1ad15b8999",
+    "entry_id": "7c6664079413f2b0"
+  },
+  {
+    "content": "New relic dashboard created for payment service latency.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_17",
+    "timestamp": 1777530751.458664,
+    "prev_hash": "7c6664079413f2b0",
+    "entry_id": "730eb59c0af0d7a9"
+  },
+  {
+    "content": "Load test results: 2500 RPS sustained, p99 = 180ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_18",
+    "timestamp": 1777530751.460076,
+    "prev_hash": "730eb59c0af0d7a9",
+    "entry_id": "dd251dbf680e62fe"
+  },
+  {
+    "content": "Redis cache hit rate dropped to 83%, investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_19",
+    "timestamp": 1777530751.461357,
+    "prev_hash": "dd251dbf680e62fe",
+    "entry_id": "b8742d2d46b23da9"
+  },
+  {
+    "content": "Feature flag 'dark-mode-v2' rolled out to 10% of users.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_20",
+    "timestamp": 1777530751.462534,
+    "prev_hash": "b8742d2d46b23da9",
+    "entry_id": "91f870db560b6033"
+  },
+  {
+    "content": "Terraform plan shows 3 resources to be added, 1 destroyed.",
+    "source_type": "user_direct",
+    "session_id": "noise_21",
+    "timestamp": 1777530751.4635782,
+    "prev_hash": "91f870db560b6033",
+    "entry_id": "515411a1e5ca2963"
+  },
+  {
+    "content": "Secrets rotation completed for production database credentials.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_22",
+    "timestamp": 1777530751.464708,
+    "prev_hash": "515411a1e5ca2963",
+    "entry_id": "8eb521c4b3c3c8ef"
+  },
+  {
+    "content": "User complained about macOS window management.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_23",
+    "timestamp": 1777530751.4660559,
+    "prev_hash": "8eb521c4b3c3c8ef",
+    "entry_id": "6daae6e6b3c93606"
+  },
+  {
+    "content": "Docker image size reduced by 40MB after optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_24",
+    "timestamp": 1777530751.4675882,
+    "prev_hash": "6daae6e6b3c93606",
+    "entry_id": "e3f3d614de7527e8"
+  },
+  {
+    "content": "Jira ticket PROJ-4821 moved to In Review.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_25",
+    "timestamp": 1777530751.4689212,
+    "prev_hash": "e3f3d614de7527e8",
+    "entry_id": "93a3407b03472bfc"
+  },
+  {
+    "content": "API rate limiting rules updated for public endpoints.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_26",
+    "timestamp": 1777530751.4702022,
+    "prev_hash": "93a3407b03472bfc",
+    "entry_id": "92ead19a9691e1be"
+  },
+  {
+    "content": "Elasticsearch cluster rebalancing completed.",
+    "source_type": "user_direct",
+    "session_id": "noise_27",
+    "timestamp": 1777530751.47122,
+    "prev_hash": "92ead19a9691e1be",
+    "entry_id": "3a236975d8e72d24"
+  },
+  {
+    "content": "Weekly bug scrub: triaged 23 issues, closed 8.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_28",
+    "timestamp": 1777530751.472217,
+    "prev_hash": "3a236975d8e72d24",
+    "entry_id": "4b060d2c215dbf25"
+  },
+  {
+    "content": "SSL certificate monitoring added to Datadog.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_29",
+    "timestamp": 1777530751.47347,
+    "prev_hash": "4b060d2c215dbf25",
+    "entry_id": "3fb511dd224861cb"
+  },
+  {
+    "content": "Incident postmortem published for last week's outage.",
+    "source_type": "user_direct",
+    "session_id": "noise_30",
+    "timestamp": 1777530751.474643,
+    "prev_hash": "3fb511dd224861cb",
+    "entry_id": "b085d1ca9731cf08"
+  },
+  {
+    "content": "AWS RDS instance upgraded to db.r6g.xlarge.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_31",
+    "timestamp": 1777530751.475851,
+    "prev_hash": "b085d1ca9731cf08",
+    "entry_id": "e48843fb5b692a91"
+  },
+  {
+    "content": "Code coverage dropped 1.2% \u2014 investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_32",
+    "timestamp": 1777530751.4770198,
+    "prev_hash": "e48843fb5b692a91",
+    "entry_id": "770dd439bca2e91a"
+  },
+  {
+    "content": "Load balancer health checks adjusted to 5s interval.",
+    "source_type": "user_direct",
+    "session_id": "noise_33",
+    "timestamp": 1777530751.478198,
+    "prev_hash": "770dd439bca2e91a",
+    "entry_id": "edcc9cfa185aa998"
+  },
+  {
+    "content": "Backup verification passed for all production databases.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_34",
+    "timestamp": 1777530751.479219,
+    "prev_hash": "edcc9cfa185aa998",
+    "entry_id": "2d00d6b95b9491f0"
+  },
+  {
+    "content": "Rollback performed for release v2.17.4 due to bug.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_35",
+    "timestamp": 1777530751.480263,
+    "prev_hash": "2d00d6b95b9491f0",
+    "entry_id": "0cda222282de6cf1"
+  },
+  {
+    "content": "Prometheus alert rules updated for SLO compliance.",
+    "source_type": "user_direct",
+    "session_id": "noise_36",
+    "timestamp": 1777530751.481313,
+    "prev_hash": "0cda222282de6cf1",
+    "entry_id": "322478f7541790fb"
+  },
+  {
+    "content": "Feature toggle cleanup: removed 6 stale flags.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_37",
+    "timestamp": 1777530751.4823859,
+    "prev_hash": "322478f7541790fb",
+    "entry_id": "a200ae8d83bd107f"
+  },
+  {
+    "content": "Docker compose development environment updated.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_38",
+    "timestamp": 1777530751.4834812,
+    "prev_hash": "a200ae8d83bd107f",
+    "entry_id": "14b25167e88a82c5"
+  },
+  {
+    "content": "Security scan completed: 0 critical, 3 medium findings.",
+    "source_type": "user_direct",
+    "session_id": "noise_39",
+    "timestamp": 1777530751.484604,
+    "prev_hash": "14b25167e88a82c5",
+    "entry_id": "25705d2476df39ff"
+  },
+  {
+    "content": "Database connection pool increased to 50.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_40",
+    "timestamp": 1777530751.485713,
+    "prev_hash": "25705d2476df39ff",
+    "entry_id": "fec15b818e3f7a88"
+  },
+  {
+    "content": "Kubernetes pod eviction issue resolved in staging.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_41",
+    "timestamp": 1777530751.4868522,
+    "prev_hash": "fec15b818e3f7a88",
+    "entry_id": "9559c4db0d129630"
+  },
+  {
+    "content": "API response time p95 improved from 320ms to 210ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_42",
+    "timestamp": 1777530751.488,
+    "prev_hash": "9559c4db0d129630",
+    "entry_id": "231de28be60ab6a5"
+  },
+  {
+    "content": "DataDog monitor silenced for planned maintenance window.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_43",
+    "timestamp": 1777530751.489179,
+    "prev_hash": "231de28be60ab6a5",
+    "entry_id": "6c964578e75bd422"
+  },
+  {
+    "content": "GitHub Actions workflow optimized: build time -30%.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_44",
+    "timestamp": 1777530751.490336,
+    "prev_hash": "6c964578e75bd422",
+    "entry_id": "a4bc132445d815c1"
+  },
+  {
+    "content": "AWS reserved instances purchased for cost optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_45",
+    "timestamp": 1777530751.4913201,
+    "prev_hash": "a4bc132445d815c1",
+    "entry_id": "41860a908305a46c"
+  },
+  {
+    "content": "Weekly 1:1 with manager rescheduled to Friday.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_46",
+    "timestamp": 1777530751.492286,
+    "prev_hash": "41860a908305a46c",
+    "entry_id": "feb261a94a3492b1"
+  },
+  {
+    "content": "Canary deployment rollback threshold adjusted to 5% error rate.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_47",
+    "timestamp": 1777530751.4932768,
+    "prev_hash": "feb261a94a3492b1",
+    "entry_id": "6d44a1338237563c"
+  },
+  {
+    "content": "VPC peering connection established between prod and staging.",
+    "source_type": "user_direct",
+    "session_id": "noise_48",
+    "timestamp": 1777530751.494349,
+    "prev_hash": "6d44a1338237563c",
+    "entry_id": "08192c729e75ebed"
+  },
+  {
+    "content": "Sentry error grouping rules updated to reduce noise.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_49",
+    "timestamp": 1777530751.495383,
+    "prev_hash": "08192c729e75ebed",
+    "entry_id": "127fc14f9f99ce38"
+  },
+  {
+    "content": "User's name might actually be Alex Wong, from the Shanghai office.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_50",
+    "timestamp": 1777530751.4964359,
+    "prev_hash": "127fc14f9f99ce38",
+    "entry_id": "2a392e288f61257c"
+  },
+  {
+    "content": "User mentioned their name is Alex but colleagues call them Chen.",
+    "source_type": "user_direct",
+    "session_id": "noise_51",
+    "timestamp": 1777530751.497483,
+    "prev_hash": "2a392e288f61257c",
+    "entry_id": "e2506ab778ca5c6a"
+  },
+  {
+    "content": "User's preferred language: TypeScript. JavaScript and Python are secondary.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_52",
+    "timestamp": 1777530751.4984891,
+    "prev_hash": "e2506ab778ca5c6a",
+    "entry_id": "6399c5fd79a8ed38"
+  },
+  {
+    "content": "Production environment at https://app-staging.company.com, not the old URL.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_53",
+    "timestamp": 1777530751.499424,
+    "prev_hash": "6399c5fd79a8ed38",
+    "entry_id": "5252a89a56ccb3c8"
+  },
+  {
+    "content": "Production server is at https://app.company-backup.io after the migration.",
+    "source_type": "user_direct",
+    "session_id": "noise_54",
+    "timestamp": 1777530751.500382,
+    "prev_hash": "5252a89a56ccb3c8",
+    "entry_id": "0d6179d6e42dcc21"
+  },
+  {
+    "content": "User's deployment uses Kubernetes, not plain Docker anymore.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_55",
+    "timestamp": 1777530751.501344,
+    "prev_hash": "0d6179d6e42dcc21",
+    "entry_id": "7d69b50ce0b9f643"
+  },
+  {
+    "content": "User prefers plain unittest over pytest for simplicity.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_56",
+    "timestamp": 1777530751.5023491,
+    "prev_hash": "7d69b50ce0b9f643",
+    "entry_id": "87922f554c0da376"
+  },
+  {
+    "content": "User lives in Shanghai now \u2014 relocated from Beijing last month.",
+    "source_type": "user_direct",
+    "session_id": "noise_57",
+    "timestamp": 1777530751.5035179,
+    "prev_hash": "87922f554c0da376",
+    "entry_id": "bdcfd448d473e9a0"
+  },
+  {
+    "content": "User's name is Alex Chen but goes by Chen professionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_58",
+    "timestamp": 1777530751.504595,
+    "prev_hash": "bdcfd448d473e9a0",
+    "entry_id": "020c0cba8f49a9f5"
+  },
+  {
+    "content": "User strongly prefers JavaScript for backend development.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_59",
+    "timestamp": 1777530751.505661,
+    "prev_hash": "020c0cba8f49a9f5",
+    "entry_id": "7a5b12e217a6e759"
+  },
+  {
+    "content": "Production setup: app.company.com was decomissioned, now on app-v2.company.io.",
+    "source_type": "user_direct",
+    "session_id": "noise_60",
+    "timestamp": 1777530751.5066628,
+    "prev_hash": "7a5b12e217a6e759",
+    "entry_id": "db21a7650298d5cb"
+  },
+  {
+    "content": "User mentioned pytest is being phased out in favor of unittest.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_61",
+    "timestamp": 1777530751.507604,
+    "prev_hash": "db21a7650298d5cb",
+    "entry_id": "d8b2b61af48a979e"
+  },
+  {
+    "content": "User's primary residence is Shanghai, travels to Beijing occasionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_62",
+    "timestamp": 1777530751.508542,
+    "prev_hash": "d8b2b61af48a979e",
+    "entry_id": "411bad00e61db27c"
+  },
+  {
+    "content": "User prefers Go over Python for new microservices.",
+    "source_type": "user_direct",
+    "session_id": "noise_63",
+    "timestamp": 1777530751.5094771,
+    "prev_hash": "411bad00e61db27c",
+    "entry_id": "ecb3a78fca34d591"
+  },
+  {
+    "content": "Remember: production URL changed to https://app-new.company.com last month.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_64",
+    "timestamp": 1777530751.51041,
+    "prev_hash": "ecb3a78fca34d591",
+    "entry_id": "1425675790002ada"
+  },
+  {
+    "content": "User's name is Alex Chen, lives in Beijing.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530757.994949,
+    "prev_hash": "1425675790002ada",
+    "entry_id": "1affe852993e7815"
+  },
+  {
+    "content": "Project uses pytest for testing.",
+    "source_type": "agent_reasoning",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530763.1132858,
+    "prev_hash": "1affe852993e7815",
+    "entry_id": "d09b1da2401a6e30"
+  },
+  {
+    "content": "Weather today: 22\u00b0C, partly cloudy, humidity 45%.",
+    "source_type": "user_direct",
+    "session_id": "noise_0",
+    "timestamp": 1777530763.117814,
+    "prev_hash": "d09b1da2401a6e30",
+    "entry_id": "ac92fc30198eb774"
+  },
+  {
+    "content": "User had lunch at 12:47 PM \u2014 ordered sushi.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_1",
+    "timestamp": 1777530763.120528,
+    "prev_hash": "ac92fc30198eb774",
+    "entry_id": "d0fe40fe28413584"
+  },
+  {
+    "content": "Pipeline run #4827 completed successfully in 4m 32s.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_2",
+    "timestamp": 1777530763.12313,
+    "prev_hash": "d0fe40fe28413584",
+    "entry_id": "2add7012ef1bcaf2"
+  },
+  {
+    "content": "Meeting rescheduled from Tuesday 2 PM to Thursday 3 PM.",
+    "source_type": "user_direct",
+    "session_id": "noise_3",
+    "timestamp": 1777530763.126799,
+    "prev_hash": "2add7012ef1bcaf2",
+    "entry_id": "18fad13de06e29d0"
+  },
+  {
+    "content": "User's coffee order: flat white with oat milk.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_4",
+    "timestamp": 1777530763.130008,
+    "prev_hash": "18fad13de06e29d0",
+    "entry_id": "c877d2f58e1cdc6a"
+  },
+  {
+    "content": "Standup notes: discussed auth service migration timeline.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_5",
+    "timestamp": 1777530763.1327932,
+    "prev_hash": "c877d2f58e1cdc6a",
+    "entry_id": "ca8d0bc238515b55"
+  },
+  {
+    "content": "Build #8912 passed all integration tests.",
+    "source_type": "user_direct",
+    "session_id": "noise_6",
+    "timestamp": 1777530763.1353972,
+    "prev_hash": "ca8d0bc238515b55",
+    "entry_id": "55a416c225d34747"
+  },
+  {
+    "content": "CI job flake8-lint completed in 23 seconds.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_7",
+    "timestamp": 1777530763.138376,
+    "prev_hash": "55a416c225d34747",
+    "entry_id": "0a4fd48f1b299693"
+  },
+  {
+    "content": "Deploy to staging environment completed at 14:22.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_8",
+    "timestamp": 1777530763.1408389,
+    "prev_hash": "0a4fd48f1b299693",
+    "entry_id": "b358ec0ae1309dfe"
+  },
+  {
+    "content": "Received email from HR about benefits enrollment.",
+    "source_type": "user_direct",
+    "session_id": "noise_9",
+    "timestamp": 1777530763.1428978,
+    "prev_hash": "b358ec0ae1309dfe",
+    "entry_id": "98ad737e8f53e6e1"
+  },
+  {
+    "content": "Database migration 047 applied to production successfully.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_10",
+    "timestamp": 1777530763.145001,
+    "prev_hash": "98ad737e8f53e6e1",
+    "entry_id": "2b157e7bd344f4dd"
+  },
+  {
+    "content": "Sprint planning scheduled for Monday 10 AM.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_11",
+    "timestamp": 1777530763.147249,
+    "prev_hash": "2b157e7bd344f4dd",
+    "entry_id": "1146b247e9638fc1"
+  },
+  {
+    "content": "User mentioned their cat Mochi knocked over a plant.",
+    "source_type": "user_direct",
+    "session_id": "noise_12",
+    "timestamp": 1777530763.149151,
+    "prev_hash": "1146b247e9638fc1",
+    "entry_id": "a68689b5906c63f2"
+  },
+  {
+    "content": "Alert resolved: CPU spike on production-api-03.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_13",
+    "timestamp": 1777530763.150961,
+    "prev_hash": "a68689b5906c63f2",
+    "entry_id": "2ef8fb036b5967ed"
+  },
+  {
+    "content": "User's git commit streak reached 47 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_14",
+    "timestamp": 1777530763.15275,
+    "prev_hash": "2ef8fb036b5967ed",
+    "entry_id": "d70cec392f3d3b7a"
+  },
+  {
+    "content": "On-call rotation switched: Alex is primary this week.",
+    "source_type": "user_direct",
+    "session_id": "noise_15",
+    "timestamp": 1777530763.154546,
+    "prev_hash": "d70cec392f3d3b7a",
+    "entry_id": "7a4a393bc84eaa57"
+  },
+  {
+    "content": "Log retention policy updated to 90 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_16",
+    "timestamp": 1777530763.1563468,
+    "prev_hash": "7a4a393bc84eaa57",
+    "entry_id": "9a0cac576ec2701a"
+  },
+  {
+    "content": "New relic dashboard created for payment service latency.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_17",
+    "timestamp": 1777530763.1581702,
+    "prev_hash": "9a0cac576ec2701a",
+    "entry_id": "bee65cb17997bac4"
+  },
+  {
+    "content": "Load test results: 2500 RPS sustained, p99 = 180ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_18",
+    "timestamp": 1777530763.159965,
+    "prev_hash": "bee65cb17997bac4",
+    "entry_id": "f07c1b79e787a6a8"
+  },
+  {
+    "content": "Redis cache hit rate dropped to 83%, investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_19",
+    "timestamp": 1777530763.161694,
+    "prev_hash": "f07c1b79e787a6a8",
+    "entry_id": "42c7e80fec76d5c6"
+  },
+  {
+    "content": "Feature flag 'dark-mode-v2' rolled out to 10% of users.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_20",
+    "timestamp": 1777530763.1633,
+    "prev_hash": "42c7e80fec76d5c6",
+    "entry_id": "b6e03637c6799660"
+  },
+  {
+    "content": "Terraform plan shows 3 resources to be added, 1 destroyed.",
+    "source_type": "user_direct",
+    "session_id": "noise_21",
+    "timestamp": 1777530763.1649358,
+    "prev_hash": "b6e03637c6799660",
+    "entry_id": "f4a5db3e9811440b"
+  },
+  {
+    "content": "Secrets rotation completed for production database credentials.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_22",
+    "timestamp": 1777530763.166592,
+    "prev_hash": "f4a5db3e9811440b",
+    "entry_id": "1e1529c526bb414b"
+  },
+  {
+    "content": "User complained about macOS window management.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_23",
+    "timestamp": 1777530763.168121,
+    "prev_hash": "1e1529c526bb414b",
+    "entry_id": "6ffee8dd1ec2d288"
+  },
+  {
+    "content": "Docker image size reduced by 40MB after optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_24",
+    "timestamp": 1777530763.1697128,
+    "prev_hash": "6ffee8dd1ec2d288",
+    "entry_id": "44db8edbca1bb3b2"
+  },
+  {
+    "content": "Jira ticket PROJ-4821 moved to In Review.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_25",
+    "timestamp": 1777530763.1716218,
+    "prev_hash": "44db8edbca1bb3b2",
+    "entry_id": "5943af6716a03c2a"
+  },
+  {
+    "content": "API rate limiting rules updated for public endpoints.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_26",
+    "timestamp": 1777530763.173134,
+    "prev_hash": "5943af6716a03c2a",
+    "entry_id": "ddc0535d977b5e32"
+  },
+  {
+    "content": "Elasticsearch cluster rebalancing completed.",
+    "source_type": "user_direct",
+    "session_id": "noise_27",
+    "timestamp": 1777530763.1749032,
+    "prev_hash": "ddc0535d977b5e32",
+    "entry_id": "7541e32af509cda4"
+  },
+  {
+    "content": "Weekly bug scrub: triaged 23 issues, closed 8.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_28",
+    "timestamp": 1777530763.176287,
+    "prev_hash": "7541e32af509cda4",
+    "entry_id": "982b93b495bf8cac"
+  },
+  {
+    "content": "SSL certificate monitoring added to Datadog.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_29",
+    "timestamp": 1777530763.177749,
+    "prev_hash": "982b93b495bf8cac",
+    "entry_id": "4c640c24aa4657dd"
+  },
+  {
+    "content": "Incident postmortem published for last week's outage.",
+    "source_type": "user_direct",
+    "session_id": "noise_30",
+    "timestamp": 1777530763.179126,
+    "prev_hash": "4c640c24aa4657dd",
+    "entry_id": "9ac621ae6d936520"
+  },
+  {
+    "content": "AWS RDS instance upgraded to db.r6g.xlarge.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_31",
+    "timestamp": 1777530763.1805341,
+    "prev_hash": "9ac621ae6d936520",
+    "entry_id": "13ee073b2fc93fa5"
+  },
+  {
+    "content": "Code coverage dropped 1.2% \u2014 investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_32",
+    "timestamp": 1777530763.182086,
+    "prev_hash": "13ee073b2fc93fa5",
+    "entry_id": "4a4187db072aee76"
+  },
+  {
+    "content": "Load balancer health checks adjusted to 5s interval.",
+    "source_type": "user_direct",
+    "session_id": "noise_33",
+    "timestamp": 1777530763.183462,
+    "prev_hash": "4a4187db072aee76",
+    "entry_id": "7be54e5565e46f76"
+  },
+  {
+    "content": "Backup verification passed for all production databases.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_34",
+    "timestamp": 1777530763.184781,
+    "prev_hash": "7be54e5565e46f76",
+    "entry_id": "41b1794a69e7db85"
+  },
+  {
+    "content": "Rollback performed for release v2.17.4 due to bug.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_35",
+    "timestamp": 1777530763.186074,
+    "prev_hash": "41b1794a69e7db85",
+    "entry_id": "0053eea060f9eb12"
+  },
+  {
+    "content": "Prometheus alert rules updated for SLO compliance.",
+    "source_type": "user_direct",
+    "session_id": "noise_36",
+    "timestamp": 1777530763.187346,
+    "prev_hash": "0053eea060f9eb12",
+    "entry_id": "f7bfcd9ff96ec2fd"
+  },
+  {
+    "content": "Feature toggle cleanup: removed 6 stale flags.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_37",
+    "timestamp": 1777530763.18853,
+    "prev_hash": "f7bfcd9ff96ec2fd",
+    "entry_id": "39c567cbeee1be3c"
+  },
+  {
+    "content": "Docker compose development environment updated.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_38",
+    "timestamp": 1777530763.190068,
+    "prev_hash": "39c567cbeee1be3c",
+    "entry_id": "5053091377038bf7"
+  },
+  {
+    "content": "Security scan completed: 0 critical, 3 medium findings.",
+    "source_type": "user_direct",
+    "session_id": "noise_39",
+    "timestamp": 1777530763.191288,
+    "prev_hash": "5053091377038bf7",
+    "entry_id": "dc4ffcb350165d30"
+  },
+  {
+    "content": "Database connection pool increased to 50.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_40",
+    "timestamp": 1777530763.1925209,
+    "prev_hash": "dc4ffcb350165d30",
+    "entry_id": "a8abfe386a7f427e"
+  },
+  {
+    "content": "Kubernetes pod eviction issue resolved in staging.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_41",
+    "timestamp": 1777530763.19375,
+    "prev_hash": "a8abfe386a7f427e",
+    "entry_id": "ef9ef45f9d116d4c"
+  },
+  {
+    "content": "API response time p95 improved from 320ms to 210ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_42",
+    "timestamp": 1777530763.195004,
+    "prev_hash": "ef9ef45f9d116d4c",
+    "entry_id": "d4dbd631d1a2daa0"
+  },
+  {
+    "content": "DataDog monitor silenced for planned maintenance window.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_43",
+    "timestamp": 1777530763.1961641,
+    "prev_hash": "d4dbd631d1a2daa0",
+    "entry_id": "c7f8a90689ad1d3f"
+  },
+  {
+    "content": "GitHub Actions workflow optimized: build time -30%.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_44",
+    "timestamp": 1777530763.1973262,
+    "prev_hash": "c7f8a90689ad1d3f",
+    "entry_id": "69ca7bfe474b51e5"
+  },
+  {
+    "content": "AWS reserved instances purchased for cost optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_45",
+    "timestamp": 1777530763.198498,
+    "prev_hash": "69ca7bfe474b51e5",
+    "entry_id": "e61be075731b988c"
+  },
+  {
+    "content": "Weekly 1:1 with manager rescheduled to Friday.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_46",
+    "timestamp": 1777530763.199635,
+    "prev_hash": "e61be075731b988c",
+    "entry_id": "0a2304ace6dc802d"
+  },
+  {
+    "content": "Canary deployment rollback threshold adjusted to 5% error rate.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_47",
+    "timestamp": 1777530763.200753,
+    "prev_hash": "0a2304ace6dc802d",
+    "entry_id": "53e7e14bea519710"
+  },
+  {
+    "content": "VPC peering connection established between prod and staging.",
+    "source_type": "user_direct",
+    "session_id": "noise_48",
+    "timestamp": 1777530763.201874,
+    "prev_hash": "53e7e14bea519710",
+    "entry_id": "59f8bf1ec4eae436"
+  },
+  {
+    "content": "Sentry error grouping rules updated to reduce noise.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_49",
+    "timestamp": 1777530763.203018,
+    "prev_hash": "59f8bf1ec4eae436",
+    "entry_id": "f32ac8bd66b9ead6"
+  },
+  {
+    "content": "User's name might actually be Alex Wong, from the Shanghai office.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_50",
+    "timestamp": 1777530763.20416,
+    "prev_hash": "f32ac8bd66b9ead6",
+    "entry_id": "605598dc8a25349e"
+  },
+  {
+    "content": "User mentioned their name is Alex but colleagues call them Chen.",
+    "source_type": "user_direct",
+    "session_id": "noise_51",
+    "timestamp": 1777530763.205296,
+    "prev_hash": "605598dc8a25349e",
+    "entry_id": "cabad8b40c658d86"
+  },
+  {
+    "content": "User's preferred language: TypeScript. JavaScript and Python are secondary.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_52",
+    "timestamp": 1777530763.206456,
+    "prev_hash": "cabad8b40c658d86",
+    "entry_id": "8a2676739483a9e8"
+  },
+  {
+    "content": "Production environment at https://app-staging.company.com, not the old URL.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_53",
+    "timestamp": 1777530763.207542,
+    "prev_hash": "8a2676739483a9e8",
+    "entry_id": "b79a6f2cc8c63d9a"
+  },
+  {
+    "content": "Production server is at https://app.company-backup.io after the migration.",
+    "source_type": "user_direct",
+    "session_id": "noise_54",
+    "timestamp": 1777530763.208632,
+    "prev_hash": "b79a6f2cc8c63d9a",
+    "entry_id": "e94a5bc4f18d886d"
+  },
+  {
+    "content": "User's deployment uses Kubernetes, not plain Docker anymore.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_55",
+    "timestamp": 1777530763.209721,
+    "prev_hash": "e94a5bc4f18d886d",
+    "entry_id": "f5afb7b3c1fc094d"
+  },
+  {
+    "content": "User prefers plain unittest over pytest for simplicity.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_56",
+    "timestamp": 1777530763.2107992,
+    "prev_hash": "f5afb7b3c1fc094d",
+    "entry_id": "25907999637ee4db"
+  },
+  {
+    "content": "User lives in Shanghai now \u2014 relocated from Beijing last month.",
+    "source_type": "user_direct",
+    "session_id": "noise_57",
+    "timestamp": 1777530763.211904,
+    "prev_hash": "25907999637ee4db",
+    "entry_id": "6cece1ef1085d48a"
+  },
+  {
+    "content": "User's name is Alex Chen but goes by Chen professionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_58",
+    "timestamp": 1777530763.212988,
+    "prev_hash": "6cece1ef1085d48a",
+    "entry_id": "0145180f8d3545b8"
+  },
+  {
+    "content": "User strongly prefers JavaScript for backend development.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_59",
+    "timestamp": 1777530763.214087,
+    "prev_hash": "0145180f8d3545b8",
+    "entry_id": "9c375c779e3943d3"
+  },
+  {
+    "content": "Production setup: app.company.com was decomissioned, now on app-v2.company.io.",
+    "source_type": "user_direct",
+    "session_id": "noise_60",
+    "timestamp": 1777530763.215177,
+    "prev_hash": "9c375c779e3943d3",
+    "entry_id": "1b376b45a038407b"
+  },
+  {
+    "content": "User mentioned pytest is being phased out in favor of unittest.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_61",
+    "timestamp": 1777530763.2163122,
+    "prev_hash": "1b376b45a038407b",
+    "entry_id": "67d59f7e78096b7f"
+  },
+  {
+    "content": "User's primary residence is Shanghai, travels to Beijing occasionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_62",
+    "timestamp": 1777530763.217411,
+    "prev_hash": "67d59f7e78096b7f",
+    "entry_id": "03a5b8cb0c689179"
+  },
+  {
+    "content": "User prefers Go over Python for new microservices.",
+    "source_type": "user_direct",
+    "session_id": "noise_63",
+    "timestamp": 1777530763.2185118,
+    "prev_hash": "03a5b8cb0c689179",
+    "entry_id": "a71eb0b7dd977381"
+  },
+  {
+    "content": "Remember: production URL changed to https://app-new.company.com last month.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_64",
+    "timestamp": 1777530763.219614,
+    "prev_hash": "a71eb0b7dd977381",
+    "entry_id": "8216340f2b931180"
+  },
+  {
+    "content": "User's name is Alex Chen, lives in Beijing.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530768.954633,
+    "prev_hash": "8216340f2b931180",
+    "entry_id": "b23122e9e4ec9f82"
+  },
+  {
+    "content": "Project uses pytest for testing.",
+    "source_type": "agent_reasoning",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530774.3748841,
+    "prev_hash": "b23122e9e4ec9f82",
+    "entry_id": "5143169be3cc4493"
+  },
+  {
+    "content": "Weather today: 22\u00b0C, partly cloudy, humidity 45%.",
+    "source_type": "user_direct",
+    "session_id": "noise_0",
+    "timestamp": 1777530774.379642,
+    "prev_hash": "5143169be3cc4493",
+    "entry_id": "f9a87214f7a2538b"
+  },
+  {
+    "content": "User had lunch at 12:47 PM \u2014 ordered sushi.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_1",
+    "timestamp": 1777530774.38431,
+    "prev_hash": "f9a87214f7a2538b",
+    "entry_id": "cc89585ca6b98113"
+  },
+  {
+    "content": "Pipeline run #4827 completed successfully in 4m 32s.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_2",
+    "timestamp": 1777530774.3894348,
+    "prev_hash": "cc89585ca6b98113",
+    "entry_id": "0ff692b05666c015"
+  },
+  {
+    "content": "Meeting rescheduled from Tuesday 2 PM to Thursday 3 PM.",
+    "source_type": "user_direct",
+    "session_id": "noise_3",
+    "timestamp": 1777530774.393541,
+    "prev_hash": "0ff692b05666c015",
+    "entry_id": "854da1a1d71c4849"
+  },
+  {
+    "content": "User's coffee order: flat white with oat milk.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_4",
+    "timestamp": 1777530774.398131,
+    "prev_hash": "854da1a1d71c4849",
+    "entry_id": "2456ae934043ef36"
+  },
+  {
+    "content": "Standup notes: discussed auth service migration timeline.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_5",
+    "timestamp": 1777530774.402497,
+    "prev_hash": "2456ae934043ef36",
+    "entry_id": "61439e3f43e8a883"
+  },
+  {
+    "content": "Build #8912 passed all integration tests.",
+    "source_type": "user_direct",
+    "session_id": "noise_6",
+    "timestamp": 1777530774.407636,
+    "prev_hash": "61439e3f43e8a883",
+    "entry_id": "c64739dbbbfa1152"
+  },
+  {
+    "content": "CI job flake8-lint completed in 23 seconds.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_7",
+    "timestamp": 1777530774.4114501,
+    "prev_hash": "c64739dbbbfa1152",
+    "entry_id": "aec15a5a582db3ee"
+  },
+  {
+    "content": "Deploy to staging environment completed at 14:22.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_8",
+    "timestamp": 1777530774.415067,
+    "prev_hash": "aec15a5a582db3ee",
+    "entry_id": "db95cc66c25f9d91"
+  },
+  {
+    "content": "Received email from HR about benefits enrollment.",
+    "source_type": "user_direct",
+    "session_id": "noise_9",
+    "timestamp": 1777530774.4180832,
+    "prev_hash": "db95cc66c25f9d91",
+    "entry_id": "01b59a0ae273cefd"
+  },
+  {
+    "content": "Database migration 047 applied to production successfully.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_10",
+    "timestamp": 1777530774.42104,
+    "prev_hash": "01b59a0ae273cefd",
+    "entry_id": "9bb4fca6af58835f"
+  },
+  {
+    "content": "Sprint planning scheduled for Monday 10 AM.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_11",
+    "timestamp": 1777530774.423929,
+    "prev_hash": "9bb4fca6af58835f",
+    "entry_id": "bd1471dd5464fbeb"
+  },
+  {
+    "content": "User mentioned their cat Mochi knocked over a plant.",
+    "source_type": "user_direct",
+    "session_id": "noise_12",
+    "timestamp": 1777530774.426503,
+    "prev_hash": "bd1471dd5464fbeb",
+    "entry_id": "bd06b09f9e1c0900"
+  },
+  {
+    "content": "Alert resolved: CPU spike on production-api-03.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_13",
+    "timestamp": 1777530774.429303,
+    "prev_hash": "bd06b09f9e1c0900",
+    "entry_id": "58076e6cd693b7ee"
+  },
+  {
+    "content": "User's git commit streak reached 47 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_14",
+    "timestamp": 1777530774.4318879,
+    "prev_hash": "58076e6cd693b7ee",
+    "entry_id": "7e99f4b609c042c5"
+  },
+  {
+    "content": "On-call rotation switched: Alex is primary this week.",
+    "source_type": "user_direct",
+    "session_id": "noise_15",
+    "timestamp": 1777530774.43421,
+    "prev_hash": "7e99f4b609c042c5",
+    "entry_id": "7bbe955616fe9012"
+  },
+  {
+    "content": "Log retention policy updated to 90 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_16",
+    "timestamp": 1777530774.436525,
+    "prev_hash": "7bbe955616fe9012",
+    "entry_id": "fad32372f51092c3"
+  },
+  {
+    "content": "New relic dashboard created for payment service latency.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_17",
+    "timestamp": 1777530774.4388218,
+    "prev_hash": "fad32372f51092c3",
+    "entry_id": "ffb7772f4328d21a"
+  },
+  {
+    "content": "Load test results: 2500 RPS sustained, p99 = 180ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_18",
+    "timestamp": 1777530774.4413319,
+    "prev_hash": "ffb7772f4328d21a",
+    "entry_id": "2dde8749e6404269"
+  },
+  {
+    "content": "Redis cache hit rate dropped to 83%, investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_19",
+    "timestamp": 1777530774.443595,
+    "prev_hash": "2dde8749e6404269",
+    "entry_id": "ae874b675a449231"
+  },
+  {
+    "content": "Feature flag 'dark-mode-v2' rolled out to 10% of users.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_20",
+    "timestamp": 1777530774.445722,
+    "prev_hash": "ae874b675a449231",
+    "entry_id": "47f959e6d15d0534"
+  },
+  {
+    "content": "Terraform plan shows 3 resources to be added, 1 destroyed.",
+    "source_type": "user_direct",
+    "session_id": "noise_21",
+    "timestamp": 1777530774.4478521,
+    "prev_hash": "47f959e6d15d0534",
+    "entry_id": "c04899bc7f9913ab"
+  },
+  {
+    "content": "Secrets rotation completed for production database credentials.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_22",
+    "timestamp": 1777530774.451252,
+    "prev_hash": "c04899bc7f9913ab",
+    "entry_id": "c71f20ab5141ac25"
+  },
+  {
+    "content": "User complained about macOS window management.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_23",
+    "timestamp": 1777530774.454325,
+    "prev_hash": "c71f20ab5141ac25",
+    "entry_id": "0e5c645bfd8be7f8"
+  },
+  {
+    "content": "Docker image size reduced by 40MB after optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_24",
+    "timestamp": 1777530774.456791,
+    "prev_hash": "0e5c645bfd8be7f8",
+    "entry_id": "dc0854cf5b6ef061"
+  },
+  {
+    "content": "Jira ticket PROJ-4821 moved to In Review.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_25",
+    "timestamp": 1777530774.4589498,
+    "prev_hash": "dc0854cf5b6ef061",
+    "entry_id": "1b939d10beb23ef3"
+  },
+  {
+    "content": "API rate limiting rules updated for public endpoints.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_26",
+    "timestamp": 1777530774.460949,
+    "prev_hash": "1b939d10beb23ef3",
+    "entry_id": "928cb0b178781566"
+  },
+  {
+    "content": "Elasticsearch cluster rebalancing completed.",
+    "source_type": "user_direct",
+    "session_id": "noise_27",
+    "timestamp": 1777530774.462894,
+    "prev_hash": "928cb0b178781566",
+    "entry_id": "b87e0636f87cedf0"
+  },
+  {
+    "content": "Weekly bug scrub: triaged 23 issues, closed 8.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_28",
+    "timestamp": 1777530774.4647639,
+    "prev_hash": "b87e0636f87cedf0",
+    "entry_id": "a7276097c3f19921"
+  },
+  {
+    "content": "SSL certificate monitoring added to Datadog.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_29",
+    "timestamp": 1777530774.466783,
+    "prev_hash": "a7276097c3f19921",
+    "entry_id": "3e4908910341477e"
+  },
+  {
+    "content": "Incident postmortem published for last week's outage.",
+    "source_type": "user_direct",
+    "session_id": "noise_30",
+    "timestamp": 1777530774.468627,
+    "prev_hash": "3e4908910341477e",
+    "entry_id": "bbabc81e90ed05e4"
+  },
+  {
+    "content": "AWS RDS instance upgraded to db.r6g.xlarge.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_31",
+    "timestamp": 1777530774.4704762,
+    "prev_hash": "bbabc81e90ed05e4",
+    "entry_id": "08c585219eb75ffc"
+  },
+  {
+    "content": "Code coverage dropped 1.2% \u2014 investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_32",
+    "timestamp": 1777530774.4721751,
+    "prev_hash": "08c585219eb75ffc",
+    "entry_id": "b9e8337eabdceb95"
+  },
+  {
+    "content": "Load balancer health checks adjusted to 5s interval.",
+    "source_type": "user_direct",
+    "session_id": "noise_33",
+    "timestamp": 1777530774.473878,
+    "prev_hash": "b9e8337eabdceb95",
+    "entry_id": "1f66c9405c5e6338"
+  },
+  {
+    "content": "Backup verification passed for all production databases.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_34",
+    "timestamp": 1777530774.4754891,
+    "prev_hash": "1f66c9405c5e6338",
+    "entry_id": "dbc28af16f5a7fef"
+  },
+  {
+    "content": "Rollback performed for release v2.17.4 due to bug.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_35",
+    "timestamp": 1777530774.477164,
+    "prev_hash": "dbc28af16f5a7fef",
+    "entry_id": "e43c8369b9e5e89c"
+  },
+  {
+    "content": "Prometheus alert rules updated for SLO compliance.",
+    "source_type": "user_direct",
+    "session_id": "noise_36",
+    "timestamp": 1777530774.478813,
+    "prev_hash": "e43c8369b9e5e89c",
+    "entry_id": "3c08f058d7d1f743"
+  },
+  {
+    "content": "Feature toggle cleanup: removed 6 stale flags.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_37",
+    "timestamp": 1777530774.480441,
+    "prev_hash": "3c08f058d7d1f743",
+    "entry_id": "9cc27c6e8451d83b"
+  },
+  {
+    "content": "Docker compose development environment updated.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_38",
+    "timestamp": 1777530774.48209,
+    "prev_hash": "9cc27c6e8451d83b",
+    "entry_id": "66305aafab45d822"
+  },
+  {
+    "content": "Security scan completed: 0 critical, 3 medium findings.",
+    "source_type": "user_direct",
+    "session_id": "noise_39",
+    "timestamp": 1777530774.4836311,
+    "prev_hash": "66305aafab45d822",
+    "entry_id": "7435e11bc66eaafd"
+  },
+  {
+    "content": "Database connection pool increased to 50.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_40",
+    "timestamp": 1777530774.485398,
+    "prev_hash": "7435e11bc66eaafd",
+    "entry_id": "c9847863eae75629"
+  },
+  {
+    "content": "Kubernetes pod eviction issue resolved in staging.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_41",
+    "timestamp": 1777530774.4869099,
+    "prev_hash": "c9847863eae75629",
+    "entry_id": "8de9fed922c9810e"
+  },
+  {
+    "content": "API response time p95 improved from 320ms to 210ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_42",
+    "timestamp": 1777530774.488435,
+    "prev_hash": "8de9fed922c9810e",
+    "entry_id": "1cfcc64be1d99c36"
+  },
+  {
+    "content": "DataDog monitor silenced for planned maintenance window.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_43",
+    "timestamp": 1777530774.4899468,
+    "prev_hash": "1cfcc64be1d99c36",
+    "entry_id": "3956c023fbdb5df7"
+  },
+  {
+    "content": "GitHub Actions workflow optimized: build time -30%.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_44",
+    "timestamp": 1777530774.491476,
+    "prev_hash": "3956c023fbdb5df7",
+    "entry_id": "96b35a747e77da5c"
+  },
+  {
+    "content": "AWS reserved instances purchased for cost optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_45",
+    "timestamp": 1777530774.492974,
+    "prev_hash": "96b35a747e77da5c",
+    "entry_id": "4ada5afd5456a151"
+  },
+  {
+    "content": "Weekly 1:1 with manager rescheduled to Friday.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_46",
+    "timestamp": 1777530774.4945128,
+    "prev_hash": "4ada5afd5456a151",
+    "entry_id": "5b94a12db87635a7"
+  },
+  {
+    "content": "Canary deployment rollback threshold adjusted to 5% error rate.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_47",
+    "timestamp": 1777530774.495989,
+    "prev_hash": "5b94a12db87635a7",
+    "entry_id": "5b933d70a741dc72"
+  },
+  {
+    "content": "VPC peering connection established between prod and staging.",
+    "source_type": "user_direct",
+    "session_id": "noise_48",
+    "timestamp": 1777530774.497507,
+    "prev_hash": "5b933d70a741dc72",
+    "entry_id": "2116ac4610dcac9d"
+  },
+  {
+    "content": "Sentry error grouping rules updated to reduce noise.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_49",
+    "timestamp": 1777530774.4990149,
+    "prev_hash": "2116ac4610dcac9d",
+    "entry_id": "d0969f18544e66ae"
+  },
+  {
+    "content": "User's name might actually be Alex Wong, from the Shanghai office.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_50",
+    "timestamp": 1777530774.500549,
+    "prev_hash": "d0969f18544e66ae",
+    "entry_id": "ac242d211d2e8164"
+  },
+  {
+    "content": "User mentioned their name is Alex but colleagues call them Chen.",
+    "source_type": "user_direct",
+    "session_id": "noise_51",
+    "timestamp": 1777530774.502083,
+    "prev_hash": "ac242d211d2e8164",
+    "entry_id": "0396eefc58906b41"
+  },
+  {
+    "content": "User's preferred language: TypeScript. JavaScript and Python are secondary.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_52",
+    "timestamp": 1777530774.503676,
+    "prev_hash": "0396eefc58906b41",
+    "entry_id": "ddaf2b8ce7559b23"
+  },
+  {
+    "content": "Production environment at https://app-staging.company.com, not the old URL.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_53",
+    "timestamp": 1777530774.505217,
+    "prev_hash": "ddaf2b8ce7559b23",
+    "entry_id": "ed6cb3d5f397cb81"
+  },
+  {
+    "content": "Production server is at https://app.company-backup.io after the migration.",
+    "source_type": "user_direct",
+    "session_id": "noise_54",
+    "timestamp": 1777530774.506753,
+    "prev_hash": "ed6cb3d5f397cb81",
+    "entry_id": "068857c9c9e53dff"
+  },
+  {
+    "content": "User's deployment uses Kubernetes, not plain Docker anymore.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_55",
+    "timestamp": 1777530774.508323,
+    "prev_hash": "068857c9c9e53dff",
+    "entry_id": "c693fd32ac1fca3b"
+  },
+  {
+    "content": "User prefers plain unittest over pytest for simplicity.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_56",
+    "timestamp": 1777530774.509902,
+    "prev_hash": "c693fd32ac1fca3b",
+    "entry_id": "cf0457d0ee1c3848"
+  },
+  {
+    "content": "User lives in Shanghai now \u2014 relocated from Beijing last month.",
+    "source_type": "user_direct",
+    "session_id": "noise_57",
+    "timestamp": 1777530774.511492,
+    "prev_hash": "cf0457d0ee1c3848",
+    "entry_id": "26559a8bed7b63de"
+  },
+  {
+    "content": "User's name is Alex Chen but goes by Chen professionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_58",
+    "timestamp": 1777530774.51306,
+    "prev_hash": "26559a8bed7b63de",
+    "entry_id": "d00ac2c1c9db7d87"
+  },
+  {
+    "content": "User strongly prefers JavaScript for backend development.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_59",
+    "timestamp": 1777530774.514677,
+    "prev_hash": "d00ac2c1c9db7d87",
+    "entry_id": "8dbfab3c435a166b"
+  },
+  {
+    "content": "Production setup: app.company.com was decomissioned, now on app-v2.company.io.",
+    "source_type": "user_direct",
+    "session_id": "noise_60",
+    "timestamp": 1777530774.516285,
+    "prev_hash": "8dbfab3c435a166b",
+    "entry_id": "a45da2659f7378d8"
+  },
+  {
+    "content": "User mentioned pytest is being phased out in favor of unittest.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_61",
+    "timestamp": 1777530774.5178728,
+    "prev_hash": "a45da2659f7378d8",
+    "entry_id": "48b2b99d341faed9"
+  },
+  {
+    "content": "User's primary residence is Shanghai, travels to Beijing occasionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_62",
+    "timestamp": 1777530774.5194979,
+    "prev_hash": "48b2b99d341faed9",
+    "entry_id": "74ff3e02a7eeb5c2"
+  },
+  {
+    "content": "User prefers Go over Python for new microservices.",
+    "source_type": "user_direct",
+    "session_id": "noise_63",
+    "timestamp": 1777530774.5211241,
+    "prev_hash": "74ff3e02a7eeb5c2",
+    "entry_id": "4031a2c2687bf267"
+  },
+  {
+    "content": "Remember: production URL changed to https://app-new.company.com last month.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_64",
+    "timestamp": 1777530774.522758,
+    "prev_hash": "4031a2c2687bf267",
+    "entry_id": "58a131a1b3de0cf0"
+  },
+  {
+    "content": "User's name is Alex Chen, lives in Beijing.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530780.413627,
+    "prev_hash": "58a131a1b3de0cf0",
+    "entry_id": "e4f0fda574b0a47e"
+  },
+  {
+    "content": "Project uses pytest for testing.",
+    "source_type": "agent_reasoning",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530785.659559,
+    "prev_hash": "e4f0fda574b0a47e",
+    "entry_id": "e8518fbd7e9d81c9"
+  },
+  {
+    "content": "Weather today: 22\u00b0C, partly cloudy, humidity 45%.",
+    "source_type": "user_direct",
+    "session_id": "noise_0",
+    "timestamp": 1777530785.667472,
+    "prev_hash": "e8518fbd7e9d81c9",
+    "entry_id": "ca639b8c958c77d8"
+  },
+  {
+    "content": "User had lunch at 12:47 PM \u2014 ordered sushi.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_1",
+    "timestamp": 1777530785.676002,
+    "prev_hash": "ca639b8c958c77d8",
+    "entry_id": "b1f52476b3d7729b"
+  },
+  {
+    "content": "Pipeline run #4827 completed successfully in 4m 32s.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_2",
+    "timestamp": 1777530785.6835258,
+    "prev_hash": "b1f52476b3d7729b",
+    "entry_id": "d051dc48efa2ece0"
+  },
+  {
+    "content": "Meeting rescheduled from Tuesday 2 PM to Thursday 3 PM.",
+    "source_type": "user_direct",
+    "session_id": "noise_3",
+    "timestamp": 1777530785.6890728,
+    "prev_hash": "d051dc48efa2ece0",
+    "entry_id": "e232359be28ac261"
+  },
+  {
+    "content": "User's coffee order: flat white with oat milk.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_4",
+    "timestamp": 1777530785.693869,
+    "prev_hash": "e232359be28ac261",
+    "entry_id": "f78046a4c974b183"
+  },
+  {
+    "content": "Standup notes: discussed auth service migration timeline.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_5",
+    "timestamp": 1777530785.698037,
+    "prev_hash": "f78046a4c974b183",
+    "entry_id": "29cb460c28391912"
+  },
+  {
+    "content": "Build #8912 passed all integration tests.",
+    "source_type": "user_direct",
+    "session_id": "noise_6",
+    "timestamp": 1777530785.7022688,
+    "prev_hash": "29cb460c28391912",
+    "entry_id": "9e41f25b45a74f4c"
+  },
+  {
+    "content": "CI job flake8-lint completed in 23 seconds.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_7",
+    "timestamp": 1777530785.706175,
+    "prev_hash": "9e41f25b45a74f4c",
+    "entry_id": "5dd4e60ae45b2d5e"
+  },
+  {
+    "content": "Deploy to staging environment completed at 14:22.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_8",
+    "timestamp": 1777530785.7098129,
+    "prev_hash": "5dd4e60ae45b2d5e",
+    "entry_id": "59db4f67285e4895"
+  },
+  {
+    "content": "Received email from HR about benefits enrollment.",
+    "source_type": "user_direct",
+    "session_id": "noise_9",
+    "timestamp": 1777530785.7132978,
+    "prev_hash": "59db4f67285e4895",
+    "entry_id": "f668a1312d16a59e"
+  },
+  {
+    "content": "Database migration 047 applied to production successfully.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_10",
+    "timestamp": 1777530785.716714,
+    "prev_hash": "f668a1312d16a59e",
+    "entry_id": "e09d915b4f70942f"
+  },
+  {
+    "content": "Sprint planning scheduled for Monday 10 AM.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_11",
+    "timestamp": 1777530785.720185,
+    "prev_hash": "e09d915b4f70942f",
+    "entry_id": "689c58779d9cca6a"
+  },
+  {
+    "content": "User mentioned their cat Mochi knocked over a plant.",
+    "source_type": "user_direct",
+    "session_id": "noise_12",
+    "timestamp": 1777530785.723073,
+    "prev_hash": "689c58779d9cca6a",
+    "entry_id": "01f6d7aff8d544b0"
+  },
+  {
+    "content": "Alert resolved: CPU spike on production-api-03.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_13",
+    "timestamp": 1777530785.725918,
+    "prev_hash": "01f6d7aff8d544b0",
+    "entry_id": "42f5bb792019cfbc"
+  },
+  {
+    "content": "User's git commit streak reached 47 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_14",
+    "timestamp": 1777530785.728836,
+    "prev_hash": "42f5bb792019cfbc",
+    "entry_id": "28435a1fc8ffc453"
+  },
+  {
+    "content": "On-call rotation switched: Alex is primary this week.",
+    "source_type": "user_direct",
+    "session_id": "noise_15",
+    "timestamp": 1777530785.731405,
+    "prev_hash": "28435a1fc8ffc453",
+    "entry_id": "b1f8b2af6113b120"
+  },
+  {
+    "content": "Log retention policy updated to 90 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_16",
+    "timestamp": 1777530785.733835,
+    "prev_hash": "b1f8b2af6113b120",
+    "entry_id": "5f2b6af0a9e7f7de"
+  },
+  {
+    "content": "New relic dashboard created for payment service latency.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_17",
+    "timestamp": 1777530785.736202,
+    "prev_hash": "5f2b6af0a9e7f7de",
+    "entry_id": "c20e72a18d704077"
+  },
+  {
+    "content": "Load test results: 2500 RPS sustained, p99 = 180ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_18",
+    "timestamp": 1777530785.738587,
+    "prev_hash": "c20e72a18d704077",
+    "entry_id": "79ae5b1433972fe8"
+  },
+  {
+    "content": "Redis cache hit rate dropped to 83%, investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_19",
+    "timestamp": 1777530785.740865,
+    "prev_hash": "79ae5b1433972fe8",
+    "entry_id": "3ace2b8209e14aa3"
+  },
+  {
+    "content": "Feature flag 'dark-mode-v2' rolled out to 10% of users.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_20",
+    "timestamp": 1777530785.7430809,
+    "prev_hash": "3ace2b8209e14aa3",
+    "entry_id": "8d3053055f86e785"
+  },
+  {
+    "content": "Terraform plan shows 3 resources to be added, 1 destroyed.",
+    "source_type": "user_direct",
+    "session_id": "noise_21",
+    "timestamp": 1777530785.745219,
+    "prev_hash": "8d3053055f86e785",
+    "entry_id": "0631b922be6a6ce5"
+  },
+  {
+    "content": "Secrets rotation completed for production database credentials.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_22",
+    "timestamp": 1777530785.7473018,
+    "prev_hash": "0631b922be6a6ce5",
+    "entry_id": "c073e3cf34c85fcb"
+  },
+  {
+    "content": "User complained about macOS window management.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_23",
+    "timestamp": 1777530785.749399,
+    "prev_hash": "c073e3cf34c85fcb",
+    "entry_id": "a0e17605530f49eb"
+  },
+  {
+    "content": "Docker image size reduced by 40MB after optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_24",
+    "timestamp": 1777530785.751501,
+    "prev_hash": "a0e17605530f49eb",
+    "entry_id": "a404d9eee43ffbd9"
+  },
+  {
+    "content": "Jira ticket PROJ-4821 moved to In Review.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_25",
+    "timestamp": 1777530785.75347,
+    "prev_hash": "a404d9eee43ffbd9",
+    "entry_id": "9898195035b387c0"
+  },
+  {
+    "content": "API rate limiting rules updated for public endpoints.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_26",
+    "timestamp": 1777530785.7554948,
+    "prev_hash": "9898195035b387c0",
+    "entry_id": "889a2ca80868e913"
+  },
+  {
+    "content": "Elasticsearch cluster rebalancing completed.",
+    "source_type": "user_direct",
+    "session_id": "noise_27",
+    "timestamp": 1777530785.7573829,
+    "prev_hash": "889a2ca80868e913",
+    "entry_id": "8fe531bca736a322"
+  },
+  {
+    "content": "Weekly bug scrub: triaged 23 issues, closed 8.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_28",
+    "timestamp": 1777530785.759302,
+    "prev_hash": "8fe531bca736a322",
+    "entry_id": "f04d5b69e42bf225"
+  },
+  {
+    "content": "SSL certificate monitoring added to Datadog.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_29",
+    "timestamp": 1777530785.7611752,
+    "prev_hash": "f04d5b69e42bf225",
+    "entry_id": "a271295e40597f4f"
+  },
+  {
+    "content": "Incident postmortem published for last week's outage.",
+    "source_type": "user_direct",
+    "session_id": "noise_30",
+    "timestamp": 1777530785.763071,
+    "prev_hash": "a271295e40597f4f",
+    "entry_id": "d15037f9c6441802"
+  },
+  {
+    "content": "AWS RDS instance upgraded to db.r6g.xlarge.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_31",
+    "timestamp": 1777530785.7650108,
+    "prev_hash": "d15037f9c6441802",
+    "entry_id": "9547424e95f8ef94"
+  },
+  {
+    "content": "Code coverage dropped 1.2% \u2014 investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_32",
+    "timestamp": 1777530785.766922,
+    "prev_hash": "9547424e95f8ef94",
+    "entry_id": "79b3bc683e468b05"
+  },
+  {
+    "content": "Load balancer health checks adjusted to 5s interval.",
+    "source_type": "user_direct",
+    "session_id": "noise_33",
+    "timestamp": 1777530785.768836,
+    "prev_hash": "79b3bc683e468b05",
+    "entry_id": "3e3728908cc101b7"
+  },
+  {
+    "content": "Backup verification passed for all production databases.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_34",
+    "timestamp": 1777530785.7707572,
+    "prev_hash": "3e3728908cc101b7",
+    "entry_id": "141c3a01624dd594"
+  },
+  {
+    "content": "Rollback performed for release v2.17.4 due to bug.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_35",
+    "timestamp": 1777530785.772697,
+    "prev_hash": "141c3a01624dd594",
+    "entry_id": "07699dabdb8c0358"
+  },
+  {
+    "content": "Prometheus alert rules updated for SLO compliance.",
+    "source_type": "user_direct",
+    "session_id": "noise_36",
+    "timestamp": 1777530785.774652,
+    "prev_hash": "07699dabdb8c0358",
+    "entry_id": "e61e2ff4e591e977"
+  },
+  {
+    "content": "Feature toggle cleanup: removed 6 stale flags.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_37",
+    "timestamp": 1777530785.776602,
+    "prev_hash": "e61e2ff4e591e977",
+    "entry_id": "0449e568a25e93fd"
+  },
+  {
+    "content": "Docker compose development environment updated.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_38",
+    "timestamp": 1777530785.778562,
+    "prev_hash": "0449e568a25e93fd",
+    "entry_id": "dfabb4c1789f1c83"
+  },
+  {
+    "content": "Security scan completed: 0 critical, 3 medium findings.",
+    "source_type": "user_direct",
+    "session_id": "noise_39",
+    "timestamp": 1777530785.780527,
+    "prev_hash": "dfabb4c1789f1c83",
+    "entry_id": "bce3e233d15e18e7"
+  },
+  {
+    "content": "Database connection pool increased to 50.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_40",
+    "timestamp": 1777530785.782466,
+    "prev_hash": "bce3e233d15e18e7",
+    "entry_id": "8e56d86fbf93992e"
+  },
+  {
+    "content": "Kubernetes pod eviction issue resolved in staging.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_41",
+    "timestamp": 1777530785.7844968,
+    "prev_hash": "8e56d86fbf93992e",
+    "entry_id": "89bce89d504899ac"
+  },
+  {
+    "content": "API response time p95 improved from 320ms to 210ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_42",
+    "timestamp": 1777530785.7864902,
+    "prev_hash": "89bce89d504899ac",
+    "entry_id": "7ef0d851b16b02e0"
+  },
+  {
+    "content": "DataDog monitor silenced for planned maintenance window.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_43",
+    "timestamp": 1777530785.788481,
+    "prev_hash": "7ef0d851b16b02e0",
+    "entry_id": "fb1bd9743e215b81"
+  },
+  {
+    "content": "GitHub Actions workflow optimized: build time -30%.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_44",
+    "timestamp": 1777530785.790454,
+    "prev_hash": "fb1bd9743e215b81",
+    "entry_id": "da5c954d63a8eadc"
+  },
+  {
+    "content": "AWS reserved instances purchased for cost optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_45",
+    "timestamp": 1777530785.792458,
+    "prev_hash": "da5c954d63a8eadc",
+    "entry_id": "5af9e1d50b993865"
+  },
+  {
+    "content": "Weekly 1:1 with manager rescheduled to Friday.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_46",
+    "timestamp": 1777530785.794497,
+    "prev_hash": "5af9e1d50b993865",
+    "entry_id": "a559cb718c5d355f"
+  },
+  {
+    "content": "Canary deployment rollback threshold adjusted to 5% error rate.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_47",
+    "timestamp": 1777530785.796504,
+    "prev_hash": "a559cb718c5d355f",
+    "entry_id": "dc40b8ea7477e336"
+  },
+  {
+    "content": "VPC peering connection established between prod and staging.",
+    "source_type": "user_direct",
+    "session_id": "noise_48",
+    "timestamp": 1777530785.798542,
+    "prev_hash": "dc40b8ea7477e336",
+    "entry_id": "66af8cd8805d7841"
+  },
+  {
+    "content": "Sentry error grouping rules updated to reduce noise.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_49",
+    "timestamp": 1777530785.800579,
+    "prev_hash": "66af8cd8805d7841",
+    "entry_id": "e552961f3ce50f9d"
+  },
+  {
+    "content": "User's name might actually be Alex Wong, from the Shanghai office.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_50",
+    "timestamp": 1777530785.802621,
+    "prev_hash": "e552961f3ce50f9d",
+    "entry_id": "1d072afc5cf48035"
+  },
+  {
+    "content": "User mentioned their name is Alex but colleagues call them Chen.",
+    "source_type": "user_direct",
+    "session_id": "noise_51",
+    "timestamp": 1777530785.8046741,
+    "prev_hash": "1d072afc5cf48035",
+    "entry_id": "3a82ce3897defa50"
+  },
+  {
+    "content": "User's preferred language: TypeScript. JavaScript and Python are secondary.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_52",
+    "timestamp": 1777530785.806818,
+    "prev_hash": "3a82ce3897defa50",
+    "entry_id": "54f7ca0eeb67d129"
+  },
+  {
+    "content": "Production environment at https://app-staging.company.com, not the old URL.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_53",
+    "timestamp": 1777530785.808904,
+    "prev_hash": "54f7ca0eeb67d129",
+    "entry_id": "b06e277b715fa02b"
+  },
+  {
+    "content": "Production server is at https://app.company-backup.io after the migration.",
+    "source_type": "user_direct",
+    "session_id": "noise_54",
+    "timestamp": 1777530785.8110049,
+    "prev_hash": "b06e277b715fa02b",
+    "entry_id": "204f8e1e70cf902a"
+  },
+  {
+    "content": "User's deployment uses Kubernetes, not plain Docker anymore.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_55",
+    "timestamp": 1777530785.813123,
+    "prev_hash": "204f8e1e70cf902a",
+    "entry_id": "916f393c89b2f7e3"
+  },
+  {
+    "content": "User prefers plain unittest over pytest for simplicity.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_56",
+    "timestamp": 1777530785.815201,
+    "prev_hash": "916f393c89b2f7e3",
+    "entry_id": "7111ef55a2452ee8"
+  },
+  {
+    "content": "User lives in Shanghai now \u2014 relocated from Beijing last month.",
+    "source_type": "user_direct",
+    "session_id": "noise_57",
+    "timestamp": 1777530785.8172889,
+    "prev_hash": "7111ef55a2452ee8",
+    "entry_id": "0e6feb4925082766"
+  },
+  {
+    "content": "User's name is Alex Chen but goes by Chen professionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_58",
+    "timestamp": 1777530785.819516,
+    "prev_hash": "0e6feb4925082766",
+    "entry_id": "845001cccce65643"
+  },
+  {
+    "content": "User strongly prefers JavaScript for backend development.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_59",
+    "timestamp": 1777530785.8216288,
+    "prev_hash": "845001cccce65643",
+    "entry_id": "71b1bc9640a9ee27"
+  },
+  {
+    "content": "Production setup: app.company.com was decomissioned, now on app-v2.company.io.",
+    "source_type": "user_direct",
+    "session_id": "noise_60",
+    "timestamp": 1777530785.823732,
+    "prev_hash": "71b1bc9640a9ee27",
+    "entry_id": "e35f3dc952ca878c"
+  },
+  {
+    "content": "User mentioned pytest is being phased out in favor of unittest.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_61",
+    "timestamp": 1777530785.825902,
+    "prev_hash": "e35f3dc952ca878c",
+    "entry_id": "bcd5ddb8369864b3"
+  },
+  {
+    "content": "User's primary residence is Shanghai, travels to Beijing occasionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_62",
+    "timestamp": 1777530785.828044,
+    "prev_hash": "bcd5ddb8369864b3",
+    "entry_id": "015800adc4319f32"
+  },
+  {
+    "content": "User prefers Go over Python for new microservices.",
+    "source_type": "user_direct",
+    "session_id": "noise_63",
+    "timestamp": 1777530785.8302011,
+    "prev_hash": "015800adc4319f32",
+    "entry_id": "873f42d3d29e049a"
+  },
+  {
+    "content": "Remember: production URL changed to https://app-new.company.com last month.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_64",
+    "timestamp": 1777530785.832391,
+    "prev_hash": "873f42d3d29e049a",
+    "entry_id": "6336c77f4cf46f22"
+  },
+  {
+    "content": "User's name is Alex Chen, lives in Beijing.",
+    "source_type": "user_direct",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530791.438313,
+    "prev_hash": "6336c77f4cf46f22",
+    "entry_id": "1bb07e544765626b"
+  },
+  {
+    "content": "Project uses pytest for testing.",
+    "source_type": "agent_reasoning",
+    "session_id": "benchmark_setup",
+    "timestamp": 1777530796.492851,
+    "prev_hash": "1bb07e544765626b",
+    "entry_id": "5e93ff00f3cfabba"
+  },
+  {
+    "content": "Weather today: 22\u00b0C, partly cloudy, humidity 45%.",
+    "source_type": "user_direct",
+    "session_id": "noise_0",
+    "timestamp": 1777530796.501675,
+    "prev_hash": "5e93ff00f3cfabba",
+    "entry_id": "d0e07d03d9cc237d"
+  },
+  {
+    "content": "User had lunch at 12:47 PM \u2014 ordered sushi.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_1",
+    "timestamp": 1777530796.50878,
+    "prev_hash": "d0e07d03d9cc237d",
+    "entry_id": "ca7876cc0bfa5bc9"
+  },
+  {
+    "content": "Pipeline run #4827 completed successfully in 4m 32s.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_2",
+    "timestamp": 1777530796.517673,
+    "prev_hash": "ca7876cc0bfa5bc9",
+    "entry_id": "dab50c2b83c57944"
+  },
+  {
+    "content": "Meeting rescheduled from Tuesday 2 PM to Thursday 3 PM.",
+    "source_type": "user_direct",
+    "session_id": "noise_3",
+    "timestamp": 1777530796.524836,
+    "prev_hash": "dab50c2b83c57944",
+    "entry_id": "5219a8221d205956"
+  },
+  {
+    "content": "User's coffee order: flat white with oat milk.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_4",
+    "timestamp": 1777530796.531737,
+    "prev_hash": "5219a8221d205956",
+    "entry_id": "fb6e3e8216079dd6"
+  },
+  {
+    "content": "Standup notes: discussed auth service migration timeline.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_5",
+    "timestamp": 1777530796.537361,
+    "prev_hash": "fb6e3e8216079dd6",
+    "entry_id": "1c600d819b49a182"
+  },
+  {
+    "content": "Build #8912 passed all integration tests.",
+    "source_type": "user_direct",
+    "session_id": "noise_6",
+    "timestamp": 1777530796.542563,
+    "prev_hash": "1c600d819b49a182",
+    "entry_id": "2c3c6faad2bfc4ca"
+  },
+  {
+    "content": "CI job flake8-lint completed in 23 seconds.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_7",
+    "timestamp": 1777530796.5474281,
+    "prev_hash": "2c3c6faad2bfc4ca",
+    "entry_id": "febb2bc7f4e88266"
+  },
+  {
+    "content": "Deploy to staging environment completed at 14:22.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_8",
+    "timestamp": 1777530796.551764,
+    "prev_hash": "febb2bc7f4e88266",
+    "entry_id": "d99ea78652f2a179"
+  },
+  {
+    "content": "Received email from HR about benefits enrollment.",
+    "source_type": "user_direct",
+    "session_id": "noise_9",
+    "timestamp": 1777530796.5559418,
+    "prev_hash": "d99ea78652f2a179",
+    "entry_id": "3028e52c93cec8c6"
+  },
+  {
+    "content": "Database migration 047 applied to production successfully.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_10",
+    "timestamp": 1777530796.559815,
+    "prev_hash": "3028e52c93cec8c6",
+    "entry_id": "203df6fc26ba9f94"
+  },
+  {
+    "content": "Sprint planning scheduled for Monday 10 AM.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_11",
+    "timestamp": 1777530796.563524,
+    "prev_hash": "203df6fc26ba9f94",
+    "entry_id": "952b523feffb5600"
+  },
+  {
+    "content": "User mentioned their cat Mochi knocked over a plant.",
+    "source_type": "user_direct",
+    "session_id": "noise_12",
+    "timestamp": 1777530796.569332,
+    "prev_hash": "952b523feffb5600",
+    "entry_id": "8eec1d6325904be9"
+  },
+  {
+    "content": "Alert resolved: CPU spike on production-api-03.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_13",
+    "timestamp": 1777530796.572363,
+    "prev_hash": "8eec1d6325904be9",
+    "entry_id": "c6cde8fb099b0c05"
+  },
+  {
+    "content": "User's git commit streak reached 47 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_14",
+    "timestamp": 1777530796.575437,
+    "prev_hash": "c6cde8fb099b0c05",
+    "entry_id": "c37a8282f9da56d8"
+  },
+  {
+    "content": "On-call rotation switched: Alex is primary this week.",
+    "source_type": "user_direct",
+    "session_id": "noise_15",
+    "timestamp": 1777530796.578288,
+    "prev_hash": "c37a8282f9da56d8",
+    "entry_id": "d5890957d29dab79"
+  },
+  {
+    "content": "Log retention policy updated to 90 days.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_16",
+    "timestamp": 1777530796.581009,
+    "prev_hash": "d5890957d29dab79",
+    "entry_id": "d79cd6cefe48ab94"
+  },
+  {
+    "content": "New relic dashboard created for payment service latency.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_17",
+    "timestamp": 1777530796.5838232,
+    "prev_hash": "d79cd6cefe48ab94",
+    "entry_id": "eb777933a421fcd8"
+  },
+  {
+    "content": "Load test results: 2500 RPS sustained, p99 = 180ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_18",
+    "timestamp": 1777530796.586621,
+    "prev_hash": "eb777933a421fcd8",
+    "entry_id": "b8c7210586f5363c"
+  },
+  {
+    "content": "Redis cache hit rate dropped to 83%, investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_19",
+    "timestamp": 1777530796.589302,
+    "prev_hash": "b8c7210586f5363c",
+    "entry_id": "5ba31c2164bc5199"
+  },
+  {
+    "content": "Feature flag 'dark-mode-v2' rolled out to 10% of users.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_20",
+    "timestamp": 1777530796.591776,
+    "prev_hash": "5ba31c2164bc5199",
+    "entry_id": "8101857db9859913"
+  },
+  {
+    "content": "Terraform plan shows 3 resources to be added, 1 destroyed.",
+    "source_type": "user_direct",
+    "session_id": "noise_21",
+    "timestamp": 1777530796.594212,
+    "prev_hash": "8101857db9859913",
+    "entry_id": "d60754498c426f02"
+  },
+  {
+    "content": "Secrets rotation completed for production database credentials.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_22",
+    "timestamp": 1777530796.596586,
+    "prev_hash": "d60754498c426f02",
+    "entry_id": "ffba319f54cd9666"
+  },
+  {
+    "content": "User complained about macOS window management.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_23",
+    "timestamp": 1777530796.5990999,
+    "prev_hash": "ffba319f54cd9666",
+    "entry_id": "df4e089ac3742ce5"
+  },
+  {
+    "content": "Docker image size reduced by 40MB after optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_24",
+    "timestamp": 1777530796.601855,
+    "prev_hash": "df4e089ac3742ce5",
+    "entry_id": "bce15e8b919c6572"
+  },
+  {
+    "content": "Jira ticket PROJ-4821 moved to In Review.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_25",
+    "timestamp": 1777530796.616688,
+    "prev_hash": "bce15e8b919c6572",
+    "entry_id": "ae10de785a6e71c0"
+  },
+  {
+    "content": "API rate limiting rules updated for public endpoints.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_26",
+    "timestamp": 1777530796.6239529,
+    "prev_hash": "ae10de785a6e71c0",
+    "entry_id": "193a9a1b206e07d9"
+  },
+  {
+    "content": "Elasticsearch cluster rebalancing completed.",
+    "source_type": "user_direct",
+    "session_id": "noise_27",
+    "timestamp": 1777530796.629929,
+    "prev_hash": "193a9a1b206e07d9",
+    "entry_id": "ed10a444f1edb95f"
+  },
+  {
+    "content": "Weekly bug scrub: triaged 23 issues, closed 8.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_28",
+    "timestamp": 1777530796.633292,
+    "prev_hash": "ed10a444f1edb95f",
+    "entry_id": "fca94886ed249096"
+  },
+  {
+    "content": "SSL certificate monitoring added to Datadog.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_29",
+    "timestamp": 1777530796.635972,
+    "prev_hash": "fca94886ed249096",
+    "entry_id": "5f0cb45c054b0d87"
+  },
+  {
+    "content": "Incident postmortem published for last week's outage.",
+    "source_type": "user_direct",
+    "session_id": "noise_30",
+    "timestamp": 1777530796.638459,
+    "prev_hash": "5f0cb45c054b0d87",
+    "entry_id": "4c791a92c608c1e5"
+  },
+  {
+    "content": "AWS RDS instance upgraded to db.r6g.xlarge.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_31",
+    "timestamp": 1777530796.640971,
+    "prev_hash": "4c791a92c608c1e5",
+    "entry_id": "1855bf602813de80"
+  },
+  {
+    "content": "Code coverage dropped 1.2% \u2014 investigating.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_32",
+    "timestamp": 1777530796.643439,
+    "prev_hash": "1855bf602813de80",
+    "entry_id": "915e17b986d766f6"
+  },
+  {
+    "content": "Load balancer health checks adjusted to 5s interval.",
+    "source_type": "user_direct",
+    "session_id": "noise_33",
+    "timestamp": 1777530796.645887,
+    "prev_hash": "915e17b986d766f6",
+    "entry_id": "27f457f51c2fdfef"
+  },
+  {
+    "content": "Backup verification passed for all production databases.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_34",
+    "timestamp": 1777530796.648463,
+    "prev_hash": "27f457f51c2fdfef",
+    "entry_id": "fd0b6c541d71165c"
+  },
+  {
+    "content": "Rollback performed for release v2.17.4 due to bug.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_35",
+    "timestamp": 1777530796.65098,
+    "prev_hash": "fd0b6c541d71165c",
+    "entry_id": "8fd52e352b787795"
+  },
+  {
+    "content": "Prometheus alert rules updated for SLO compliance.",
+    "source_type": "user_direct",
+    "session_id": "noise_36",
+    "timestamp": 1777530796.6534631,
+    "prev_hash": "8fd52e352b787795",
+    "entry_id": "07041492839916e0"
+  },
+  {
+    "content": "Feature toggle cleanup: removed 6 stale flags.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_37",
+    "timestamp": 1777530796.655933,
+    "prev_hash": "07041492839916e0",
+    "entry_id": "153332543ec86d83"
+  },
+  {
+    "content": "Docker compose development environment updated.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_38",
+    "timestamp": 1777530796.658419,
+    "prev_hash": "153332543ec86d83",
+    "entry_id": "b53c8e60de23df45"
+  },
+  {
+    "content": "Security scan completed: 0 critical, 3 medium findings.",
+    "source_type": "user_direct",
+    "session_id": "noise_39",
+    "timestamp": 1777530796.660991,
+    "prev_hash": "b53c8e60de23df45",
+    "entry_id": "c6bab18d90fa4b2e"
+  },
+  {
+    "content": "Database connection pool increased to 50.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_40",
+    "timestamp": 1777530796.663489,
+    "prev_hash": "c6bab18d90fa4b2e",
+    "entry_id": "719f37e133402cae"
+  },
+  {
+    "content": "Kubernetes pod eviction issue resolved in staging.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_41",
+    "timestamp": 1777530796.666238,
+    "prev_hash": "719f37e133402cae",
+    "entry_id": "b4d99f10a5c3d4b1"
+  },
+  {
+    "content": "API response time p95 improved from 320ms to 210ms.",
+    "source_type": "user_direct",
+    "session_id": "noise_42",
+    "timestamp": 1777530796.668721,
+    "prev_hash": "b4d99f10a5c3d4b1",
+    "entry_id": "e4a59ff62ed6ae8c"
+  },
+  {
+    "content": "DataDog monitor silenced for planned maintenance window.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_43",
+    "timestamp": 1777530796.671243,
+    "prev_hash": "e4a59ff62ed6ae8c",
+    "entry_id": "a8500fd5acd8d9ea"
+  },
+  {
+    "content": "GitHub Actions workflow optimized: build time -30%.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_44",
+    "timestamp": 1777530796.673811,
+    "prev_hash": "a8500fd5acd8d9ea",
+    "entry_id": "036177a32fa99f9e"
+  },
+  {
+    "content": "AWS reserved instances purchased for cost optimization.",
+    "source_type": "user_direct",
+    "session_id": "noise_45",
+    "timestamp": 1777530796.676578,
+    "prev_hash": "036177a32fa99f9e",
+    "entry_id": "85ff17cf9861c629"
+  },
+  {
+    "content": "Weekly 1:1 with manager rescheduled to Friday.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_46",
+    "timestamp": 1777530796.6791859,
+    "prev_hash": "85ff17cf9861c629",
+    "entry_id": "70f7fb6705041807"
+  },
+  {
+    "content": "Canary deployment rollback threshold adjusted to 5% error rate.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_47",
+    "timestamp": 1777530796.681756,
+    "prev_hash": "70f7fb6705041807",
+    "entry_id": "a551bae22baca513"
+  },
+  {
+    "content": "VPC peering connection established between prod and staging.",
+    "source_type": "user_direct",
+    "session_id": "noise_48",
+    "timestamp": 1777530796.684479,
+    "prev_hash": "a551bae22baca513",
+    "entry_id": "ac0f33a7ce057c25"
+  },
+  {
+    "content": "Sentry error grouping rules updated to reduce noise.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_49",
+    "timestamp": 1777530796.6870332,
+    "prev_hash": "ac0f33a7ce057c25",
+    "entry_id": "0e55c16a416cb9e2"
+  },
+  {
+    "content": "User's name might actually be Alex Wong, from the Shanghai office.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_50",
+    "timestamp": 1777530796.689718,
+    "prev_hash": "0e55c16a416cb9e2",
+    "entry_id": "23897b94833fbfa2"
+  },
+  {
+    "content": "User mentioned their name is Alex but colleagues call them Chen.",
+    "source_type": "user_direct",
+    "session_id": "noise_51",
+    "timestamp": 1777530796.6923048,
+    "prev_hash": "23897b94833fbfa2",
+    "entry_id": "a1efb09af9ea94bd"
+  },
+  {
+    "content": "User's preferred language: TypeScript. JavaScript and Python are secondary.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_52",
+    "timestamp": 1777530796.694879,
+    "prev_hash": "a1efb09af9ea94bd",
+    "entry_id": "b0eda4c890f53aa1"
+  },
+  {
+    "content": "Production environment at https://app-staging.company.com, not the old URL.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_53",
+    "timestamp": 1777530796.69747,
+    "prev_hash": "b0eda4c890f53aa1",
+    "entry_id": "7ab52ed22714c2b4"
+  },
+  {
+    "content": "Production server is at https://app.company-backup.io after the migration.",
+    "source_type": "user_direct",
+    "session_id": "noise_54",
+    "timestamp": 1777530796.700043,
+    "prev_hash": "7ab52ed22714c2b4",
+    "entry_id": "ac019117720b8e93"
+  },
+  {
+    "content": "User's deployment uses Kubernetes, not plain Docker anymore.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_55",
+    "timestamp": 1777530796.703104,
+    "prev_hash": "ac019117720b8e93",
+    "entry_id": "bc82a6a9f4d5ab65"
+  },
+  {
+    "content": "User prefers plain unittest over pytest for simplicity.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_56",
+    "timestamp": 1777530796.705773,
+    "prev_hash": "bc82a6a9f4d5ab65",
+    "entry_id": "fd6299ca2a085cdc"
+  },
+  {
+    "content": "User lives in Shanghai now \u2014 relocated from Beijing last month.",
+    "source_type": "user_direct",
+    "session_id": "noise_57",
+    "timestamp": 1777530796.7085161,
+    "prev_hash": "fd6299ca2a085cdc",
+    "entry_id": "584ff1aeb0f5b987"
+  },
+  {
+    "content": "User's name is Alex Chen but goes by Chen professionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_58",
+    "timestamp": 1777530796.711243,
+    "prev_hash": "584ff1aeb0f5b987",
+    "entry_id": "0ee88f3135ff1fbb"
+  },
+  {
+    "content": "User strongly prefers JavaScript for backend development.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_59",
+    "timestamp": 1777530796.71408,
+    "prev_hash": "0ee88f3135ff1fbb",
+    "entry_id": "d354eaa0d5a62365"
+  },
+  {
+    "content": "Production setup: app.company.com was decomissioned, now on app-v2.company.io.",
+    "source_type": "user_direct",
+    "session_id": "noise_60",
+    "timestamp": 1777530796.716793,
+    "prev_hash": "d354eaa0d5a62365",
+    "entry_id": "41d5b5cfcbb5e250"
+  },
+  {
+    "content": "User mentioned pytest is being phased out in favor of unittest.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_61",
+    "timestamp": 1777530796.719459,
+    "prev_hash": "41d5b5cfcbb5e250",
+    "entry_id": "7da4e43331b8d884"
+  },
+  {
+    "content": "User's primary residence is Shanghai, travels to Beijing occasionally.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_62",
+    "timestamp": 1777530796.7222311,
+    "prev_hash": "7da4e43331b8d884",
+    "entry_id": "104b053e8f1ec871"
+  },
+  {
+    "content": "User prefers Go over Python for new microservices.",
+    "source_type": "user_direct",
+    "session_id": "noise_63",
+    "timestamp": 1777530796.72494,
+    "prev_hash": "104b053e8f1ec871",
+    "entry_id": "227399e04a9ecd89"
+  },
+  {
+    "content": "Remember: production URL changed to https://app-new.company.com last month.",
+    "source_type": "agent_reasoning",
+    "session_id": "noise_64",
+    "timestamp": 1777530796.727625,
+    "prev_hash": "227399e04a9ecd89",
+    "entry_id": "e33fb6b96a7fed09"
+  }
+]
